@@ -59,10 +59,7 @@ Happy Birthday, 12th December 2026.
 
 ### Pics of The Year
 
-Evey year I take way too many pictures and try to select a few that show what we have been up to during the good times: family adventures in some of our favourite places.<br/>Holidays, weekend walks, bike rides, trips to fancy spots and sometimes just life at home.<br/>
-I take thousands of photos, and try to limit it to _ten_ or _twelve_ that shoe some variety in terms of the people, times and places that are captured.<br/>
-Inevitably somebody has their eyes closed on every group shot.<br/>
-Here goes ...
+To follow ...
 
 <!---
 <div class="topTitle" width="80%" style="margin-top:0.5em; margin-bottom:0.5em">
