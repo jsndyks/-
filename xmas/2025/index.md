@@ -16,7 +16,7 @@
 
 <div class='navBar' markdown="1">
 
-[2025](../2025) &nbsp;&nbsp;&laquo;&nbsp;&nbsp; [2023](../2023) &nbsp;&nbsp;&laquo;&nbsp;&nbsp; [2022](../2022) &nbsp;&nbsp;&laquo;&nbsp;&nbsp; [2021](../2021) &nbsp;&nbsp;&laquo;&nbsp;&nbsp; [2020](../2020) &nbsp;&nbsp;&laquo;&nbsp;&nbsp; [2019](../2019) &nbsp;&nbsp;&laquo;&nbsp;&nbsp; [2018](../2018) &nbsp;&nbsp;&laquo;&nbsp;&nbsp; [2017](../2017) &nbsp;&nbsp;&laquo;&nbsp;&nbsp; [2016](../2016) &nbsp;&nbsp;&laquo;&nbsp;&nbsp; [2015](../2015) &nbsp;&nbsp;&laquo;&nbsp;&nbsp; [2014](../2014) &nbsp;&nbsp;&laquo;&nbsp;&nbsp; [2013](../2013) &nbsp;&nbsp;&laquo;&nbsp;&nbsp; [2012](../2012) &nbsp;&nbsp;&laquo;&nbsp;&nbsp; [2011](../2011) &nbsp;&nbsp;&laquo;&nbsp;&nbsp; [2010](../2010) &nbsp;&nbsp;&laquo;&nbsp;&nbsp; [2009](../2009) &nbsp;&nbsp;&laquo;&nbsp;&nbsp; [2008](../2008) &nbsp;&nbsp;&laquo;&nbsp;&nbsp; [2007](../2007) &nbsp;&nbsp;&laquo;&nbsp;&nbsp; [2006](../2006) 
+[2026](../2026) &nbsp;&nbsp;&laquo;&nbsp;&nbsp; [2025](../2025) &nbsp;&nbsp;&laquo;&nbsp;&nbsp; 2024 &nbsp;&nbsp;&laquo;&nbsp;&nbsp; [2023](../2023) &nbsp;&nbsp;&laquo;&nbsp;&nbsp; [2022](../2022) &nbsp;&nbsp;&laquo;&nbsp;&nbsp; [2021](../2021) &nbsp;&nbsp;&laquo;&nbsp;&nbsp; [2020](../2020) &nbsp;&nbsp;&laquo;&nbsp;&nbsp; [2019](../2019) &nbsp;&nbsp;&laquo;&nbsp;&nbsp; [2018](../2018) &nbsp;&nbsp;&laquo;&nbsp;&nbsp; [2017](../2017) &nbsp;&nbsp;&laquo;&nbsp;&nbsp; [2016](../2016) &nbsp;&nbsp;&laquo;&nbsp;&nbsp; [2015](../2015) &nbsp;&nbsp;&laquo;&nbsp;&nbsp; [2014](../2014) &nbsp;&nbsp;&laquo;&nbsp;&nbsp; [2013](../2013) &nbsp;&nbsp;&laquo;&nbsp;&nbsp; [2012](../2012) &nbsp;&nbsp;&laquo;&nbsp;&nbsp; [2011](../2011) &nbsp;&nbsp;&laquo;&nbsp;&nbsp; [2010](../2010) &nbsp;&nbsp;&laquo;&nbsp;&nbsp; [2009](../2009) &nbsp;&nbsp;&laquo;&nbsp;&nbsp; [2008](../2008) &nbsp;&nbsp;&laquo;&nbsp;&nbsp; [2007](../2007) &nbsp;&nbsp;&laquo;&nbsp;&nbsp; [2006](../2006) 
 <br/>[alma](../alma) &nbsp;&nbsp;&laquo;&nbsp;&nbsp; [brook](../brook) &nbsp;&nbsp;&laquo;&nbsp;&nbsp; [fred](../fred) &nbsp;&nbsp;&laquo;&nbsp;&nbsp; [nell](../nell) 
 </div>
 
@@ -24,27 +24,24 @@
 
 Our Christmas photo pack for this year ...
 
-<!---
 ### Pic of The Month
 
-Each month we take a picture to see how the kids are growing up.<br/>
-A structured record of change, or not change as they get older!
+A year late, but here are the monthly shots of the kids growing up.<br/>
 
-Alma and Nell are eleven this month, Fred and Brook are 18 in March.<br/>
-They all seem to be into it still.
+Alma and Nell became teenagers in mid-December.
 
 #### &raquo; ALMA
 
 <div class="topTitle" width="80%" style="margin-top:0.5em; margin-bottom:0.5em">
-<a href="./alma23-3600x2400.jpg"><img src="alma23-3600x2400.jpg" style="border:none"/></a>
+<a href="./alma25-3600x2400.jpg"><img src="alma25-3600x2400.jpg" style="border:none"/></a>
 </div>
 
 #### &raquo; NELL
 
 <div class="topTitle" width="80%" style="margin-top:0.5em; margin-bottom:0.5em">
-<a href="./nell23-3600x2400.jpg"><img src="nell23-3600x2400.jpg" style="border:none"/></a>
+<a href="./nell25-3600x2400.jpg"><img src="nell25-3600x2400.jpg" style="border:none"/></a>
 </div>
---->
+
 
 <!---
 #### &raquo; BROOK
