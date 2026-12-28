@@ -33,13 +33,13 @@ Alma and Nell became teenagers in mid-December.
 #### &raquo; ALMA
 
 <div class="topTitle" width="80%" style="margin-top:0.5em; margin-bottom:0.5em">
-<a href="./alma25-3600x2400.jpg"><img src="alma25-3600x2400.jpg" style="border:none"/></a>
+<a href="./alma25-3600x2400.jpg"><img src="alma25-900x600.jpg" style="border:none"/></a>
 </div>
 
 #### &raquo; NELL
 
 <div class="topTitle" width="80%" style="margin-top:0.5em; margin-bottom:0.5em">
-<a href="./nell25-3600x2400.jpg"><img src="nell25-3600x2400.jpg" style="border:none"/></a>
+<a href="./nell25-900x600.jpg"><img src="nell25-900x600.jpg" style="border:none"/></a>
 </div>
 
 
@@ -64,60 +64,60 @@ I take thousands of photos, and try to limit it to _ten_ or _twelve_ that shoe s
 Inevitably somebody has their eyes closed on every group shot.<br/>
 Here goes ...
 
-<div class="topTitle" width="80%" style="margin-top:0.5em; margin-bottom:0.5em">
-<a href="xmas2025.alma.aber.jpg"><img src="xmas2025.alma.aber.jpg" style="border:dashed #e0e0e0 1px"/></a>
+<div class="smallPic">
+<a href="xmas2025.alma.aber.jpg"><img src="./img/xmas2025.alma.aber.900x600.jpg"/></a>
 </div>
 
-<div class="topTitle" width="80%" style="margin-top:0.5em; margin-bottom:0.5em">
-<a href="xmas2025.nell.skye.jpg"><img src="xmas2025.nell.skye.jpg" style="border:dashed #e0e0e0 1px"/></a>
+<div class="smallPic">
+<a href="xmas2025.nell.skye.jpg"><img src="./img/xmas2025.nell.skye.900x600.jpg"/></a>
 </div>
 
-<div class="topTitle" width="80%" style="margin-top:0.5em; margin-bottom:0.5em">
-<a href="xmas2025.fred.alps.jpg"><img src="xmas2025.fred.alps.jpg" style="border:dashed #e0e0e0 1px"/></a>
+<div class="smallPic">
+<a href="xmas2025.fred.alps.jpg"><img src="./img/xmas2025.fred.alps.900x600.jpg"/></a>
 </div>
 
-<div class="topTitle" width="80%" style="margin-top:0.5em; margin-bottom:0.5em">
-<a href="xmas2025.jbf.univ.jpg"><img src="xmas2025.jbf.univ.jpg" style="border:dashed #e0e0e0 1px"/></a>
+<div class="smallPic">
+<a href="xmas2025.jbf.univ.jpg"><img src="./img/xmas2025.jbf.univ.900x600.jpg"/></a>
 </div>
 
-<div class="topTitle" width="80%" style="margin-top:0.5em; margin-bottom:0.5em">
-<a href="xmas2025.ena.east.jpg"><img src="xmas2025.ena.east.jpg" style="border:dashed #e0e0e0 1px"/></a>
+<div class="smallPic">
+<a href="xmas2025.ena.east.jpg"><img src="./img/xmas2025.ena.east.900x600.jpg"/></a>
 </div>
 
-<div class="topTitle" width="80%" style="margin-top:0.5em; margin-bottom:0.5em">
-<a href="xmas2025.ean.aber.jpg"><img src="xmas2025.ean.aber.jpg" style="border:dashed #e0e0e0 1px"/></a>
+<div class="smallPic">
+<a href="xmas2025.ean.aber.jpg"><img src="./img/xmas2025.ean.aber.900x600.jpg"/></a>
 </div>
 
-<div class="topTitle" width="80%" style="margin-top:0.5em; margin-bottom:0.5em">
-<a href="xmas2025.nbaef.algo.jpg"><img src="xmas2025.nbaef.algo.jpg" style="border:dashed #e0e0e0 1px"/></a>
+<div class="smallPic">
+<a href="xmas2025.nbaef.algo.jpg"><img src="./img/xmas2025.nbaef.algo.900x600.jpg"/></a>
 </div>
 
-<div class="topTitle" width="80%" style="margin-top:0.5em; margin-bottom:0.5em">
-<a href="xmas2025.all.skye.jpg"><img src="xmas2025.all.skye.jpg" style="border:dashed #e0e0e0 1px"/></a>
+<div class="smallPic">
+<a href="xmas2025.all.skye.jpg"><img src="./img/xmas2025.all.skye.900x600.jpg"/></a>
 </div>
 
-<div class="topTitle" width="80%" style="margin-top:0.5em; margin-bottom:0.5em">
-<a href="xmas2025.fred.algo.jpg"><img src="xmas2025.fred.algo.jpg" style="border:dashed #e0e0e0 1px"/></a>
+<div class="smallPic">
+<a href="xmas2025.fred.algo.jpg"><img src="./img/xmas2025.fred.algo.900x600.jpg"/></a>
 </div>
 
-<div class="topTitle" width="80%" style="margin-top:0.5em; margin-bottom:0.5em">
-<a href="xmas2025.ae.mary.jpg"><img src="xmas2025.ae.mary.jpg" style="border:dashed #e0e0e0 1px"/></a>
+<div class="smallPic">
+<a href="xmas2025.ae.mary.jpg"><img src="./img/xmas2025.ae.mary.900x600.jpg"/></a>
 </div>
 
-<div class="topTitle" width="80%" style="margin-top:0.5em; margin-bottom:0.5em">
-<a href="xmas2025.efna.skye.jpg"><img src="xmas2025.efna.skye.jpg" style="border:dashed #e0e0e0 1px"/></a>
+<div class="smallPic">
+<a href="xmas2025.efna.skye.jpg"><img src="./img/xmas2025.efna.skye.900x600.jpg"/></a>
 </div>
 
-<div class="topTitle" width="80%" style="margin-top:0.5em; margin-bottom:0.5em">
-<a href="xmas2025.ena.gbay.jpg"><img src="xmas2025.ena.gbay.jpg" style="border:dashed #e0e0e0 1px"/></a>
+<div class="smallPic">
+<a href="xmas2025.ena.gbay.jpg"><img src="./img/xmas2025.ena.gbay.900x600.jpg"/></a>
 </div>
 
-<div class="topTitle" width="80%" style="margin-top:0.5em; margin-bottom:0.5em">
-<a href="xmas2025.all.algo.jpg"><img src="xmas2025.all.algo.jpg" style="border:dashed #e0e0e0 1px"/></a>
+<div class="smallPic">
+<a href="xmas2025.all.algo.jpg"><img src="./img/xmas2025.all.algo.900x600.jpg"/></a>
 </div>
 
-<div class="topTitle" width="80%" style="margin-top:0.5em; margin-bottom:0.5em">
-<a href="xmas2025.all.home.jpg"><img src="xmas2025.all.home.jpg" style="border:dashed #e0e0e0 1px"/></a>
+<div class="smallPic">
+<a href="xmas2025.all.home.jpg"><img src="./img/xmas2025.all.home.900x600.jpg"/></a>
 </div>
 
 <!---
