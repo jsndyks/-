@@ -14,10 +14,10 @@
 </style>
 
 <div class="oneCol" markdown="1">
-  <div class='navBar' markdown="1">
-  [2026](../2026) &nbsp;&nbsp;&laquo;&nbsp;&nbsp; [2025](../2025) &nbsp;&nbsp;&laquo;&nbsp;&nbsp; [2024](../2024) &nbsp;&nbsp;&laquo;&nbsp;&nbsp; [2023](../2023) &nbsp;&nbsp;&laquo;&nbsp;&nbsp; [2022](../2022) &nbsp;&nbsp;&laquo;&nbsp;&nbsp; [2021](../2021) &nbsp;&nbsp;&laquo;&nbsp;&nbsp; [2020](../2020) &nbsp;&nbsp;&laquo;&nbsp;&nbsp; [2019](../2019) &nbsp;&nbsp;&laquo;&nbsp;&nbsp; [2018](../2018) &nbsp;&nbsp;&laquo;&nbsp;&nbsp; [2017](../2017) &nbsp;&nbsp;&laquo;&nbsp;&nbsp;<br/>[2016](../2016) &nbsp;&nbsp;&laquo;&nbsp;&nbsp; [2015](../2015) &nbsp;&nbsp;&laquo;&nbsp;&nbsp; [2014](../2014) &nbsp;&nbsp;&laquo;&nbsp;&nbsp; [2013](../2013) &nbsp;&nbsp;&laquo;&nbsp;&nbsp; [2012](../2012) &nbsp;&nbsp;&laquo;&nbsp;&nbsp; [2011](../2011) &nbsp;&nbsp;&laquo;&nbsp;&nbsp; [2010](../2010) &nbsp;&nbsp;&laquo;&nbsp;&nbsp; [2009](../2009) &nbsp;&nbsp;&laquo;&nbsp;&nbsp; [2008](../2008) &nbsp;&nbsp;&laquo;&nbsp;&nbsp; [2007](../2007) &nbsp;&nbsp;&laquo;&nbsp;&nbsp;<br/>[2006](../2006) 
-  <br/>[alma](../alma) &nbsp;&nbsp;&laquo;&nbsp;&nbsp; [brook](../brook) &nbsp;&nbsp;&laquo;&nbsp;&nbsp; [fred](../fred) &nbsp;&nbsp;&laquo;&nbsp;&nbsp; [nell](../nell) 
-  </div>
+<div class='navBar' markdown="1">
+[2026](../2026) &nbsp;&nbsp;&laquo;&nbsp;&nbsp; [2025](../2025) &nbsp;&nbsp;&laquo;&nbsp;&nbsp; [2024](../2024) &nbsp;&nbsp;&laquo;&nbsp;&nbsp; [2023](../2023) &nbsp;&nbsp;&laquo;&nbsp;&nbsp; [2022](../2022) &nbsp;&nbsp;&laquo;&nbsp;&nbsp; [2021](../2021) &nbsp;&nbsp;&laquo;&nbsp;&nbsp; [2020](../2020) &nbsp;&nbsp;&laquo;&nbsp;&nbsp; [2019](../2019) &nbsp;&nbsp;&laquo;&nbsp;&nbsp; [2018](../2018) &nbsp;&nbsp;&laquo;&nbsp;&nbsp; [2017](../2017) &nbsp;&nbsp;&laquo;&nbsp;&nbsp;<br/>[2016](../2016) &nbsp;&nbsp;&laquo;&nbsp;&nbsp; [2015](../2015) &nbsp;&nbsp;&laquo;&nbsp;&nbsp; [2014](../2014) &nbsp;&nbsp;&laquo;&nbsp;&nbsp; [2013](../2013) &nbsp;&nbsp;&laquo;&nbsp;&nbsp; [2012](../2012) &nbsp;&nbsp;&laquo;&nbsp;&nbsp; [2011](../2011) &nbsp;&nbsp;&laquo;&nbsp;&nbsp; [2010](../2010) &nbsp;&nbsp;&laquo;&nbsp;&nbsp; [2009](../2009) &nbsp;&nbsp;&laquo;&nbsp;&nbsp; [2008](../2008) &nbsp;&nbsp;&laquo;&nbsp;&nbsp; [2007](../2007) &nbsp;&nbsp;&laquo;&nbsp;&nbsp;<br/>[2006](../2006) 
+<br/>[alma](../alma) &nbsp;&nbsp;&laquo;&nbsp;&nbsp; [brook](../brook) &nbsp;&nbsp;&laquo;&nbsp;&nbsp; [fred](../fred) &nbsp;&nbsp;&laquo;&nbsp;&nbsp; [nell](../nell) 
+</div>
 
 ## xmas 2025
 
@@ -61,7 +61,8 @@ Alma and Nell became teenagers in mid-December.
 Evey year I take way too many pictures and try to select a few that show what we have been up to during the good times: family adventures in some of our favourite places.<br/>Holidays, weekend walks, bike rides, trips to fancy spots and sometimes just life at home.<br/>
 I take thousands of photos, and try to limit it to _ten_ or _twelve_ that show   some variety in terms of the people, times and places that are captured.<br/>
 Inevitably somebody has their eyes closed on every group shot.<br/>
-Here goes ...
+Here goes ... disappearing Scilly sandbars, spectacular skylines on Skye, midnight swimming in Sweden, valleys full of water in Wales and cloud in Savoie and a car park on campus.
+
 
 <div class="imgLink">
 <a href="xmas2025.alma.aber.jpg"><img src="./img/xmas2025.alma.aber.900x600.jpg"/></a>
