@@ -57,7 +57,7 @@ Nell and Alma's monthly photos.<br/>
 
 ### Pics of The Year
 
-A-level celebrations, University places, Halls of Residence and trips to the Lakes, the Scillies and North Yorkshire, plus a whole lot of walking nearer home during Jay's year of immunotherapy ...
+A-level celebrations, University places, Halls of Residence and trips to the Lakes, the Scillies, the Roaches and North Yorkshire, plus a whole lot of walking nearer home during Jay's year of immunotherapy ...
 
 
 <div class="smallPic">
