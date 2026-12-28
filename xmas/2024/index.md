@@ -24,8 +24,7 @@
 Our Christmas photo pack for this year ... click for detail.
 
 ### Pic of The Month
-
-Nell and Alma's monthly photos.<br/>
+First up, Nell and Alma's monthly photos.<br/>
 
 #### &raquo; ALMA
 
