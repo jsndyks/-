@@ -62,6 +62,10 @@ Happy Birthday, 12th December 2026.
 Some of the many many pics of the nice things we did this year ...
 
 <div class="smallPic">
+<a href="./260107-1249'06 iPhone-12pro [2833].ex-261228-1725.3600x2400.jpg"><img src="./img/260107-1249'06 iPhone-12pro [2833].ex-261228-1725.900x600.jpg" style="border:none"/></a>
+</div>
+
+<div class="smallPic">
 <a href="./260109-1114'36 iPhone-12pro [3044].ex-261228-1725.3600x2400.jpg"><img src="./img/260109-1114'36 iPhone-12pro [3044].ex-261228-1725.900x600.jpg" style="border:none"/></a>
 </div>
 
@@ -71,6 +75,10 @@ Some of the many many pics of the nice things we did this year ...
 
 <div class="smallPic">
 <a href="./260109-1404'29 iPhone-12pro [3118].ex-261228-1725.2400x3600.jpg"><img src="./img/260109-1404'29 iPhone-12pro [3118].ex-261228-1725.600x900.jpg" style="border:none"/></a>
+</div>
+
+<div class="smallPic">
+<a href="./260404-1005'38 iPhone-12pro [4301].ex-261228-1725.3600x2400.jpg"><img src="./img/260404-1005'38 iPhone-12pro [4301].ex-261228-1725.900x600.jpg" style="border:none"/></a>
 </div>
 
 <div class="smallPic">
@@ -111,6 +119,10 @@ Some of the many many pics of the nice things we did this year ...
 
 <div class="smallPic">
 <a href="./260724-1014'42 iPhone-12pro [7921].ex-261228-1725.3600x2400.jpg"><img src="./img/260724-1014'42 iPhone-12pro [7921].ex-261228-1725.900x600.jpg" style="border:none"/></a>
+</div>
+
+<div class="smallPic">
+<a href="./260724-1131'49 iPhone-12pro [7969].ex-261228-1725.3600x2400.jpg"><img src="./img/260724-1131'49 iPhone-12pro [7969].ex-261228-1725.900x600.jpg" style="border:none"/></a>
 </div>
 
 <div class="smallPic">
@@ -157,6 +169,11 @@ Some of the many many pics of the nice things we did this year ...
 <a href="./260727-1816'39 iPhone-12pro [8445].ex-261228-1725.3600x2400.jpg"><img src="./img/260727-1816'39 iPhone-12pro [8445].ex-261228-1725.900x600.jpg" style="border:none"/></a>
 </div>
 
+
+<div class="smallPic">
+<a href="./260729-0831'23 iPhone-12pro [8611].ex-261228-1725.3600x2400.jpg"><img src="./img/260729-0831'23 iPhone-12pro [8611].ex-261228-1725.900x600.jpg" style="border:none"/></a>
+</div>
+
 <div class="smallPic">
 <a href="./260730-0754'07 iPhone-12pro [8801].ex-261228-1725.3600x2400.jpg"><img src="./img/260730-0754'07 iPhone-12pro [8801].ex-261228-1725.900x600.jpg" style="border:none"/></a>
 </div>
@@ -178,6 +195,14 @@ Some of the many many pics of the nice things we did this year ...
 </div>
 
 <div class="smallPic">
+<a href="./260812-1907'00 iPhone-12pro [9387].ex-261228-1725.2400x3600.jpg"><img src="./img/260812-1907'00 iPhone-12pro [9387].ex-261228-1725.600x900.jpg" style="border:none"/></a>
+</div>
+
+<div class="smallPic">
+<a href="./260812-1944'24 iPhone-12pro [9415].ex-261228-1725.2400x3600.jpg"><img src="./img/260812-1944'24 iPhone-12pro [9415].ex-261228-1725.600x900.jpg" style="border:none"/></a>
+</div>
+
+<div class="smallPic">
 <a href="./260816-0834'21 iPhone-12pro [9507].ex-261228-1725.3600x2400.jpg"><img src="./img/260816-0834'21 iPhone-12pro [9507].ex-261228-1725.900x600.jpg" style="border:none"/></a>
 </div>
 
@@ -189,29 +214,6 @@ Some of the many many pics of the nice things we did this year ...
 <a href="./260821-2012'12 iPhone-12pro [9791].ex-261228-1725.3600x2400.jpg"><img src="./img/260821-2012'12 iPhone-12pro [9791].ex-261228-1725.900x600.jpg" style="border:none"/></a>
 </div>
 
-<div class="smallPic">
-<a href="./260724-1131'49 iPhone-12pro [7969].ex-261228-1725.3600x2400.jpg"><img src="./img/260724-1131'49 iPhone-12pro [7969].ex-261228-1725.900x600.jpg" style="border:none"/></a>
-</div>
-
-<div class="smallPic">
-<a href="./260404-1005'38 iPhone-12pro [4301].ex-261228-1725.3600x2400.jpg"><img src="./img/260404-1005'38 iPhone-12pro [4301].ex-261228-1725.900x600.jpg" style="border:none"/></a>
-</div>
-
-<div class="smallPic">
-<a href="./260107-1249'06 iPhone-12pro [2833].ex-261228-1725.3600x2400.jpg"><img src="./img/260107-1249'06 iPhone-12pro [2833].ex-261228-1725.900x600.jpg" style="border:none"/></a>
-</div>
-
-<div class="smallPic">
-<a href="./260729-0831'23 iPhone-12pro [8611].ex-261228-1725.3600x2400.jpg"><img src="./img/260729-0831'23 iPhone-12pro [8611].ex-261228-1725.900x600.jpg" style="border:none"/></a>
-</div>
-
-<div class="smallPic">
-<a href="./260812-1907'00 iPhone-12pro [9387].ex-261228-1725.2400x3600.jpg"><img src="./img/260812-1907'00 iPhone-12pro [9387].ex-261228-1725.600x900.jpg" style="border:none"/></a>
-</div>
-
-<div class="smallPic">
-<a href="./260812-1944'24 iPhone-12pro [9415].ex-261228-1725.2400x3600.jpg"><img src="./img/260812-1944'24 iPhone-12pro [9415].ex-261228-1725.600x900.jpg" style="border:none"/></a>
-</div>
 
 ---
 
