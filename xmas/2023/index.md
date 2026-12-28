@@ -5,14 +5,20 @@
 <style>
   ul {list-style-type: "» "; margin-left:-1em}
   li {padding-top:0.25em;padding-bottom:0.25em;}
-  .oneCol {padding-left:15%;padding-right:15%; font-size:95%; letter-spacing: +0.25px; line-height:1.65 }
-  .crash {font-weight:bold; font-size:100%}
+  .oneCol {
+      padding-left: 10%;
+      padding-right: 10%;
+      font-size: 95%;
+      letter-spacing: 0.25px;
+      line-height: 1.65;
+      container-type: inline-size;
+  }  .crash {font-weight:bold; font-size:100%}
   .crash .caps {font-weight:bold; font-size:90%; font-variant-caps: all-caps}
   .indent {font-style:normal}
   .navBar {float:right; padding-left:1em; text-align:right; markdown:1; margin-bottom:0.25em}
 </style>
 
-<div class="oneCol" width="67%" markdown="1">
+<div class="oneCol" width="80%" markdown="1">
 
 <div class='navBar' markdown="1">
 
