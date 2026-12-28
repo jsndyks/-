@@ -22,7 +22,7 @@
 
 ## xmas 2026
 
-Our Christmas photo pack for this year ...
+Our Christmas photo pack at last!
 
 ### Pic of The Month
 
@@ -59,7 +59,7 @@ Happy Birthday, 12th December 2026.
 
 ### Pics of The Year
 
-Some of the many many pics of the nice things we did this year ...
+Some of the many many pics of the nice things we did this year: the Alpes in winter and summer, Paris en route; a road tip to Skye; a week on a Cornish river, the Eclipse ... and we kept bumping into the Tour de France  ...
 
 <div class="imgLink">
 <a href="./260107-1249'06 iPhone-12pro [2833].ex-261228-1725.3600x2400.jpg"><img src="./img/260107-1249'06 iPhone-12pro [2833].ex-261228-1725.900x600.jpg"/></a>
