@@ -37,7 +37,7 @@ Nell and Alma's monthly photos.<br/>
 #### &raquo; NELL
 
 <div class="topTitle" width="80%" style="margin-top:0.5em; margin-bottom:0.5em">
-<a href="./nell-dykes-2024-3600x2400.jpg"><img src="alma-dykes-2024-900x600.jpg" style="border:none"/></a>
+<a href="./nell-dykes-2024-3600x2400.jpg"><img src="nell-dykes-2024-900x600.jpg" style="border:none"/></a>
 </div>
 
 
