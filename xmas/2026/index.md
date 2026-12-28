@@ -61,8 +61,9 @@ Happy Birthday, 12th December 2026.
 
 Some of the many many pics of the nice things we did this year:<br/>
 <dl>
+<dd>the Alpes in winter </dd> 
 <dd>a road trip to Skye at Easter;</dd>
-<dd>the Alpes in winter and summer, Paris en route, 
+<dd>the Alpes in summer, Paris en route, 
 ... and we kept bumping into the Tour de France;</dd>
 <dd>a week on a Cornish river;</dd>
 <dd>an Ecliptic end to a scorching summer  ... </dd>
