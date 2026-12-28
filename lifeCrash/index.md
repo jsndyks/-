@@ -5,20 +5,12 @@
 <style>
   ul {list-style-type: "» "; margin-left:-1em}
   li {padding-top:0.25em;padding-bottom:0.25em;}
-  .oneCol {
-      padding-left: 10%;
-      padding-right: 10%;
-      font-size: 95%;
-      letter-spacing: 0.25px;
-      line-height: 1.65;
-      container-type: inline-size;
-  }  .crash {font-weight:bold; font-size:100%}
+  .crash {font-weight:bold; font-size:100%}
   .crash .caps {font-weight:bold; font-size:90%; font-variant-caps: all-caps}
   .indent {font-style:normal}
 </style>
 
-<div class="oneCol" width="80%" markdown="1">
-
+<div class="oneCol" markdown="1">
 ## LIFE CRASH
 
 When I was thinking about what has happened to me over the last few months, one term seemed to describe it pretty well: ‘**Life Crash**’.
