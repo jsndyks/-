@@ -1,6 +1,8 @@
-<head><title> xmas 2025 </title></head>
-
-<link rel="stylesheet" type="text/css" href="https://jsndyks.github.io/web/css/pages.css"/>
+<head><title> xmas 2025</title>
+  <script src="https://jsndyks.github.io/web/js/lightbox.js" defer></script>
+  <link rel="stylesheet" href="https://jsndyks.github.io/web/css/lightbox.css">
+  <link rel="stylesheet" type="text/css" href="https://jsndyks.github.io/web/css/pages.css"/>
+</head>
 
 <style>
   ul {list-style-type: "» "; margin-left:-1em}
