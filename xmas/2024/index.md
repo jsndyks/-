@@ -30,13 +30,13 @@ Nell and Alma's monthly photos.<br/>
 
 #### &raquo; ALMA
 
-<div class="smallPic">
+<div class="imgLink">
 <a href="./alma-dykes-2024-3600x2400.jpg"><img src="alma-dykes-2024-900x600.jpg" /></a>
 </div>
 
 #### &raquo; NELL
 
-<div class="smallPic">
+<div class="imgLink">
 <a href="./nell-dykes-2024-3600x2400.jpg"><img src="nell-dykes-2024-900x600.jpg" /></a>
 </div>
 
@@ -44,13 +44,13 @@ Nell and Alma's monthly photos.<br/>
 <!---
 #### &raquo; BROOK
 
-<div class="smallPic">
+<div class="imgLink">
 <a href="./brook23-3600x2400.jpg"><img src="brook23-3600x2400.jpg" /></a>
 </div>
 
 #### &raquo; FRED
 
-<div class="smallPic">
+<div class="imgLink">
 <a href="./fred23-3600x2400.jpg"><img src="fred23-3600x2400.jpg" /></a>
 </div>
 --->
@@ -60,131 +60,131 @@ Nell and Alma's monthly photos.<br/>
 A-level celebrations, University places, Halls of Residence and trips to the Lakes, the Scillies, the Roaches and North Yorkshire, plus a whole lot of walking nearer home during Jay's year of immunotherapy ...
 
 
-<div class="smallPic">
+<div class="imgLink">
 <a href="./240224-1156'12 iPhone-12pro [4417].ex-261228-1827.3600x2400.jpg"><img src="./img/240224-1156'12 iPhone-12pro [4417].ex-261228-1827.900x600.jpg" /></a>
 </div>
 
-<div class="smallPic">
+<div class="imgLink">
 <a href="./240224-1156'20 iPhone-12pro [4419].ex-261228-1827.3600x2400.jpg"><img src="./img/240224-1156'20 iPhone-12pro [4419].ex-261228-1827.900x600.jpg" /></a>
 </div>
 
-<div class="smallPic">
+<div class="imgLink">
 <a href="./240408-1331'15 iPhone-12pro [5562].ex-261228-1827.3600x2400.jpg"><img src="./img/240408-1331'15 iPhone-12pro [5562].ex-261228-1827.900x600.jpg" /></a>
 </div>
 
-<div class="smallPic">
+<div class="imgLink">
 <a href="./240411-1103'09 iPhone-12pro [5794].ex-261228-1827.3600x2400.jpg"><img src="./img/240411-1103'09 iPhone-12pro [5794].ex-261228-1827.900x600.jpg" /></a>
 </div>
 
-<div class="smallPic">
+<div class="imgLink">
 <a href="./240411-1114'11 iPhone-12pro [5798].ex-261228-1827.3600x2400.jpg"><img src="./img/240411-1114'11 iPhone-12pro [5798].ex-261228-1827.900x600.jpg" /></a>
 </div>
 
-<div class="smallPic">
+<div class="imgLink">
 <a href="./240412-1844'01 iPhone-12pro [5926].ex-261228-1827.3600x2400.jpg"><img src="./img/240412-1844'01 iPhone-12pro [5926].ex-261228-1827.900x600.jpg" /></a>
 </div>
 
-<div class="smallPic">
+<div class="imgLink">
 <a href="./240425-2219'08 81240b6e-81e9-4c99-8e2d-0485e735f702.ex-261228-1827.2400x3600.jpg"><img src="./img/240425-2219'08 81240b6e-81e9-4c99-8e2d-0485e735f702.ex-261228-1827.600x900.jpg" /></a>
 </div>
 
-<div class="smallPic">
+<div class="imgLink">
 <a href="./240527-1542'31 iPhone-12pro [6591].ex-261228-1827.3600x2400.jpg"><img src="./img/240527-1542'31 iPhone-12pro [6591].ex-261228-1827.900x600.jpg" /></a>
 </div>
 
-<div class="smallPic">
+<div class="imgLink">
 <a href="./240527-1550'56 iPhone-12pro [6597].ex-261228-1827.3600x2400.jpg"><img src="./img/240527-1550'56 iPhone-12pro [6597].ex-261228-1827.900x600.jpg" /></a>
 </div>
 
-<div class="smallPic">
+<div class="imgLink">
 <a href="./240626-2036'30 iPhone-12pro [7134].ex-261228-1827.3600x2400.jpg"><img src="./img/240626-2036'30 iPhone-12pro [7134].ex-261228-1827.900x600.jpg" /></a>
 </div>
 
-<div class="smallPic">
+<div class="imgLink">
 <a href="./240714-1353'04 iPhone-12pro [7507].ex-261228-1827.3600x2400.jpg"><img src="./img/240714-1353'04 iPhone-12pro [7507].ex-261228-1827.900x600.jpg" /></a>
 </div>
 
-<div class="smallPic">
+<div class="imgLink">
 <a href="./240803-1343'34 iPhone-12pro [8051].ex-261228-1827.2400x3600.jpg"><img src="./img/240803-1343'34 iPhone-12pro [8051].ex-261228-1827.600x900.jpg" /></a>
 </div>
 
-<div class="smallPic">
+<div class="imgLink">
 <a href="./240806-0900'37 tg-6 [8291].ex-261228-1827.3600x2400.jpg"><img src="./img/240806-0900'37 tg-6 [8291].ex-261228-1827.900x600.jpg" /></a>
 </div>
 
-<div class="smallPic">
+<div class="imgLink">
 <a href="./240811-2058'36 iPhone-12pro [8855].ex-261228-1827.3600x2400.jpg"><img src="./img/240811-2058'36 iPhone-12pro [8855].ex-261228-1827.900x600.jpg" /></a>
 </div>
 
-<div class="smallPic">
+<div class="imgLink">
 <a href="./240811-2058'55 iPhone-12pro [8856].ex-261228-1827.3600x2400.jpg"><img src="./img/240811-2058'55 iPhone-12pro [8856].ex-261228-1827.900x600.jpg" /></a>
 </div>
 
-<div class="smallPic">
+<div class="imgLink">
 <a href="./240812-1645'43 tg-6 [8973].ex-261228-1827.3600x2400.jpg"><img src="./img/240812-1645'43 tg-6 [8973].ex-261228-1827.900x600.jpg" /></a>
 </div>
 
-<div class="smallPic">
+<div class="imgLink">
 <a href="./240815-0802'10 iPhone-12pro [9249].ex-261228-1827.3600x2400.jpg"><img src="./img/240815-0802'10 iPhone-12pro [9249].ex-261228-1827.900x600.jpg" /></a>
 </div>
 
-<div class="smallPic">
+<div class="imgLink">
 <a href="./240815-0807'06 iPhone-12pro [9252].ex-261228-1827.3600x2400.jpg"><img src="./img/240815-0807'06 iPhone-12pro [9252].ex-261228-1827.900x600.jpg" /></a>
 </div>
 
-<div class="smallPic">
+<div class="imgLink">
 <a href="./240815-1031'45 iPhone-12pro [9268].ex-261228-1827.3600x2400.jpg"><img src="./img/240815-1031'45 iPhone-12pro [9268].ex-261228-1827.900x600.jpg" /></a>
 </div>
 
-<div class="smallPic">
+<div class="imgLink">
 <a href="./240822-1756'46 iPhone-12pro [9421].ex-261228-1827.3600x2400.jpg"><img src="./img/240822-1756'46 iPhone-12pro [9421].ex-261228-1827.900x600.jpg" /></a>
 </div>
 
-<div class="smallPic">
+<div class="imgLink">
 <a href="./240822-1848'41 iPhone-12pro [9440].ex-261228-1827.3600x2400.jpg"><img src="./img/240822-1848'41 iPhone-12pro [9440].ex-261228-1827.900x600.jpg" /></a>
 </div>
 
-<div class="smallPic">
+<div class="imgLink">
 <a href="./240826-0950'59 iPhone-12pro [9474].ex-261228-1827.3600x2400.jpg"><img src="./img/240826-0950'59 iPhone-12pro [9474].ex-261228-1827.900x600.jpg" /></a>
 </div>
 
-<div class="smallPic">
+<div class="imgLink">
 <a href="./240826-1648'27 iPhone-12pro [9529].ex-261228-1827.3600x2400.jpg"><img src="./img/240826-1648'27 iPhone-12pro [9529].ex-261228-1827.900x600.jpg" /></a>
 </div>
 
-<div class="smallPic">
+<div class="imgLink">
 <a href="./240826-1719'43 iPhone-12pro [9538].ex-261228-1827.3600x2400.jpg"><img src="./img/240826-1719'43 iPhone-12pro [9538].ex-261228-1827.900x600.jpg" /></a>
 </div>
 
-<div class="smallPic">
+<div class="imgLink">
 <a href="./240921-1557'10 iPhone-12pro [0498].ex-261228-1827.2400x3600.jpg"><img src="./img/240921-1557'10 iPhone-12pro [0498].ex-261228-1827.600x900.jpg" /></a>
 </div>
 
-<div class="smallPic">
+<div class="imgLink">
 <a href="./240922-1205'37 iPhone-12pro [0503].ex-261228-1827.2400x3600.jpg"><img src="./img/240922-1205'37 iPhone-12pro [0503].ex-261228-1827.600x900.jpg" /></a>
 </div>
 
-<div class="smallPic">
+<div class="imgLink">
 <a href="./241013-1309'15 iPhone-12pro [0781].ex-261228-1827.3600x2400.jpg"><img src="./img/241013-1309'15 iPhone-12pro [0781].ex-261228-1827.900x600.jpg" /></a>
 </div>
 
-<div class="smallPic">
+<div class="imgLink">
 <a href="./241013-1615'45 iPhone-12pro [0819].ex-261228-1827.3600x2400.jpg"><img src="./img/241013-1615'45 iPhone-12pro [0819].ex-261228-1827.900x600.jpg" /></a>
 </div>
 
-<div class="smallPic">
+<div class="imgLink">
 <a href="./241026-1147'21 iPhone-12pro [0986].ex-261228-1827.3600x2400.jpg"><img src="./img/241026-1147'21 iPhone-12pro [0986].ex-261228-1827.900x600.jpg" /></a>
 </div>
 
-<div class="smallPic">
+<div class="imgLink">
 <a href="./241027-1310'42 iPhone-12pro [1104].ex-261228-1827.3600x2400.jpg"><img src="./img/241027-1310'42 iPhone-12pro [1104].ex-261228-1827.900x600.jpg" /></a>
 </div>
 
-<div class="smallPic">
+<div class="imgLink">
 <a href="./241125-1157'46 iPhone-12pro [1388].ex-261228-1827.3600x2400.jpg"><img src="./img/241125-1157'46 iPhone-12pro [1388].ex-261228-1827.900x600.jpg" /></a>
 </div>
 
-<div class="smallPic">
+<div class="imgLink">
 <a href="./241230-1245'05 iPhone-12pro [2058].ex-261228-1827.3600x2400.jpg"><img src="./img/241230-1245'05 iPhone-12pro [2058].ex-261228-1827.900x600.jpg" /></a>
 </div>
 

@@ -32,13 +32,13 @@ Alma and Nell became teenagers in mid-December.
 
 #### &raquo; ALMA
 
-<div class="smallPic">
+<div class="imgLink">
 <a href="./alma25-3600x2400.jpg"><img src="alma25-900x600.jpg" style="border:none"/></a>
 </div>
 
 #### &raquo; NELL
 
-<div class="smallPic">
+<div class="imgLink">
 <a href="./nell25-900x600.jpg"><img src="nell25-900x600.jpg" style="border:none"/></a>
 </div>
 
@@ -46,13 +46,13 @@ Alma and Nell became teenagers in mid-December.
 <!---
 #### &raquo; BROOK
 
-<div class="smallPic">
+<div class="imgLink">
 <a href="./brook23-3600x2400.jpg"><img src="brook23-3600x2400.jpg" style="border:none"/></a>
 </div>
 
 #### &raquo; FRED
 
-<div class="smallPic">
+<div class="imgLink">
 <a href="./fred23-3600x2400.jpg"><img src="fred23-3600x2400.jpg" style="border:none"/></a>
 </div>
 --->
@@ -64,59 +64,59 @@ I take thousands of photos, and try to limit it to _ten_ or _twelve_ that show  
 Inevitably somebody has their eyes closed on every group shot.<br/>
 Here goes ...
 
-<div class="smallPic">
+<div class="imgLink">
 <a href="xmas2025.alma.aber.jpg"><img src="./img/xmas2025.alma.aber.900x600.jpg"/></a>
 </div>
 
-<div class="smallPic">
+<div class="imgLink">
 <a href="xmas2025.nell.skye.jpg"><img src="./img/xmas2025.nell.skye.900x600.jpg"/></a>
 </div>
 
-<div class="smallPic">
+<div class="imgLink">
 <a href="xmas2025.fred.alps.jpg"><img src="./img/xmas2025.fred.alps.900x600.jpg"/></a>
 </div>
 
-<div class="smallPic">
+<div class="imgLink">
 <a href="xmas2025.jbf.univ.jpg"><img src="./img/xmas2025.jbf.univ.900x600.jpg"/></a>
 </div>
 
-<div class="smallPic">
+<div class="imgLink">
 <a href="xmas2025.ena.east.jpg"><img src="./img/xmas2025.ena.east.900x600.jpg"/></a>
 </div>
 
-<div class="smallPic">
+<div class="imgLink">
 <a href="xmas2025.ean.aber.jpg"><img src="./img/xmas2025.ean.aber.900x600.jpg"/></a>
 </div>
 
-<div class="smallPic">
+<div class="imgLink">
 <a href="xmas2025.nbaef.algo.jpg"><img src="./img/xmas2025.nbaef.algo.900x600.jpg"/></a>
 </div>
 
-<div class="smallPic">
+<div class="imgLink">
 <a href="xmas2025.all.skye.jpg"><img src="./img/xmas2025.all.skye.900x600.jpg"/></a>
 </div>
 
-<div class="smallPic">
+<div class="imgLink">
 <a href="xmas2025.fred.algo.jpg"><img src="./img/xmas2025.fred.algo.900x600.jpg"/></a>
 </div>
 
-<div class="smallPic">
+<div class="imgLink">
 <a href="xmas2025.ae.mary.jpg"><img src="./img/xmas2025.ae.mary.900x600.jpg"/></a>
 </div>
 
-<div class="smallPic">
+<div class="imgLink">
 <a href="xmas2025.efna.skye.jpg"><img src="./img/xmas2025.efna.skye.900x600.jpg"/></a>
 </div>
 
-<div class="smallPic">
+<div class="imgLink">
 <a href="xmas2025.ena.gbay.jpg"><img src="./img/xmas2025.ena.gbay.900x600.jpg"/></a>
 </div>
 
-<div class="smallPic">
+<div class="imgLink">
 <a href="xmas2025.all.algo.jpg"><img src="./img/xmas2025.all.algo.900x600.jpg"/></a>
 </div>
 
-<div class="smallPic">
+<div class="imgLink">
 <a href="xmas2025.all.home.jpg"><img src="./img/xmas2025.all.home.900x600.jpg"/></a>
 </div>
 
@@ -126,7 +126,7 @@ Here goes ...
 Some time soon after the Summer Holidays the girls get asked to make charity _Christmas Cards_ at school!<br/>
 Here goes!
 
-<div class="smallPic">
+<div class="imgLink">
 <a href="xmas2023.card.jpg"><img src="xmas2023.card.jpg" style="border:dashed #e0e0e0 1px"/></a>
 </div>
 --->
