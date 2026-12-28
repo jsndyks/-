@@ -32,13 +32,13 @@ Alma and Nell became teenagers in mid-December.
 
 #### &raquo; ALMA
 
-<div class="topTitle" width="80%" style="margin-top:0.5em; margin-bottom:0.5em">
+<div class="smallPic">
 <a href="./alma25-3600x2400.jpg"><img src="alma25-900x600.jpg" style="border:none"/></a>
 </div>
 
 #### &raquo; NELL
 
-<div class="topTitle" width="80%" style="margin-top:0.5em; margin-bottom:0.5em">
+<div class="smallPic">
 <a href="./nell25-900x600.jpg"><img src="nell25-900x600.jpg" style="border:none"/></a>
 </div>
 
@@ -46,13 +46,13 @@ Alma and Nell became teenagers in mid-December.
 <!---
 #### &raquo; BROOK
 
-<div class="topTitle" width="80%" style="margin-top:0.5em; margin-bottom:0.5em">
+<div class="smallPic">
 <a href="./brook23-3600x2400.jpg"><img src="brook23-3600x2400.jpg" style="border:none"/></a>
 </div>
 
 #### &raquo; FRED
 
-<div class="topTitle" width="80%" style="margin-top:0.5em; margin-bottom:0.5em">
+<div class="smallPic">
 <a href="./fred23-3600x2400.jpg"><img src="fred23-3600x2400.jpg" style="border:none"/></a>
 </div>
 --->
@@ -126,7 +126,7 @@ Here goes ...
 Some time soon after the Summer Holidays the girls get asked to make charity _Christmas Cards_ at school!<br/>
 Here goes!
 
-<div class="topTitle" width="80%" style="margin-top:0.5em; margin-bottom:0.5em">
+<div class="smallPic">
 <a href="xmas2023.card.jpg"><img src="xmas2023.card.jpg" style="border:dashed #e0e0e0 1px"/></a>
 </div>
 --->

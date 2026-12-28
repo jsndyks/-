@@ -32,13 +32,13 @@ Happy Birthday, 12th December 2026.
 
 #### &raquo; ALMA
 
-<div class="topTitle" width="80%" style="margin-top:0.5em; margin-bottom:0.5em">
+<div class="smallPic">
 <a href="./alma26-3600x2400.jpg"><img src="alma26-900x600.jpg" style="border:none"/></a>
 </div>
 
 #### &raquo; NELL
 
-<div class="topTitle" width="80%" style="margin-top:0.5em; margin-bottom:0.5em">
+<div class="smallPic">
 <a href="./nell26-3600x2400.jpg"><img src="nell26-900x600.jpg" style="border:none"/></a>
 </div>
 
@@ -46,13 +46,13 @@ Happy Birthday, 12th December 2026.
 <!---
 #### &raquo; BROOK
 
-<div class="topTitle" width="80%" style="margin-top:0.5em; margin-bottom:0.5em">
+<div class="smallPic">
 <a href="./brook23-3600x2400.jpg"><img src="brook23-3600x2400.jpg" style="border:none"/></a>
 </div>
 
 #### &raquo; FRED
 
-<div class="topTitle" width="80%" style="margin-top:0.5em; margin-bottom:0.5em">
+<div class="smallPic">
 <a href="./fred23-3600x2400.jpg"><img src="fred23-3600x2400.jpg" style="border:none"/></a>
 </div>
 --->
