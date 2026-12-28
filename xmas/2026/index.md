@@ -24,7 +24,8 @@
 
 ## xmas 2026
 
-Our Christmas photo pack at last!
+Our Christmas photo pack at last!<br/>
+Click a pic to flick through the set.
 
 ### Pic of The Month
 

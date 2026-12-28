@@ -24,7 +24,7 @@
 
 ## xmas 2025
 
-Our Christmas photo pack for this year ...
+Our Christmas photo pack for this year ... hopefully with a carousel if you click a photo.
 
 ### Pic of The Month
 

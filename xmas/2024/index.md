@@ -24,7 +24,7 @@
 
 ## xmas 2024
 
-Our Christmas photo pack for this year ...
+Our Christmas photo pack for this year ... click for detail.
 
 ### Pic of The Month
 
