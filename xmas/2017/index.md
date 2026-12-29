@@ -1,4 +1,4 @@
-<head><title> xmas 2017 </title><
+<head><title> xmas 2017 </title>
   <script src="https://jsndyks.github.io/web/js/lightbox.js" defer></script>
   <link rel="stylesheet" href="https://jsndyks.github.io/web/css/lightbox.css">
   <link rel="stylesheet" type="text/css" href="https://jsndyks.github.io/web/css/pages.css"/>

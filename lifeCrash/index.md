@@ -1,4 +1,4 @@
-<head><title> life crash </title></head>
+<head><title> life crash </title>/head>
 
 <link rel="stylesheet" type="text/css" href="https://jsndyks.github.io/web/css/pages.css"/>
 
