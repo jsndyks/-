@@ -1,0 +1,265 @@
+Already exists: ./2013/img/xmas2013-iko-6x4.1200x800.jpg
+Already exists: ./2013/img/xmas2013-alma-6x4.1200x800.jpg
+Already exists: ./2013/img/fred13-1200x800.jpg
+Already exists: ./2013/img/iko13-1200x800.jpg
+Already exists: ./2013/img/xmas2013-nell-6x4.1200x800.jpg
+Already exists: ./2013/img/alma13-1200x800.jpg
+Already exists: ./2013/img/xmas2013-fred-6x4.1200x800.jpg
+Already exists: ./2013/img/nell13-1200x800.jpg
+Already exists: ./2014/img/nell14-1200x800.jpg
+Already exists: ./2014/img/iko14-1200x800.jpg
+Created: ./2014/img/xmas2014.nell.1200x800.jpg
+Already exists: ./2014/img/alma14-1200x800.jpg
+Created: ./2014/img/xmas2014.pairs.an.1200x800.jpg
+Created: ./2014/img/xmas2014.pairs.if.1200x800.jpg
+Already exists: ./2014/img/fred14-1200x800.jpg
+Created: ./2014/img/xmas2014.fred.1200x800.jpg
+Created: ./2014/img/xmas2014.iko.1200x800.jpg
+Created: ./2014/img/xmas2014.alma.1200x800.jpg
+Already exists: ./2022/img/xmas2022.card.800x1200.jpg
+Already exists: ./2022/img/xmas2022.allFour.fredAndBrook.1200x800.jpg
+Already exists: ./2022/img/xmas2022.allFour.nornour.1200x800.jpg
+Already exists: ./2022/img/xmas2022.allFour.brook.1200x800.jpg
+Already exists: ./2022/img/fred22-1200x800.jpg
+Already exists: ./2022/img/brook22-1200x800.jpg
+Already exists: ./2022/img/xmas2022.allFour.birmingham.1200x800.jpg
+Already exists: ./2022/img/xmas2022.allFour.nell.1200x800.jpg
+Already exists: ./2022/img/xmas2022.allFour.cricket.1200x800.jpg
+Already exists: ./2022/img/nell22-1200x800.jpg
+Already exists: ./2022/img/alma22-1200x800.jpg
+Already exists: ./2022/img/xmas2022.allFour.alma.1200x800.jpg
+Already exists: ./2022/img/xmas2022.allFour.fred.1200x800.jpg
+Already exists: ./2022/img/xmas2022.allFour.kayaks.1200x800.jpg
+Already exists: ./2022/img/xmas2022.allFour.borthygest.1200x800.jpg
+Already exists: ./2025/img/xmas2025.ena.east.1200x800.jpg
+Already exists: ./2025/img/alma-dykes-2025-1200x800.jpg
+Already exists: ./2025/img/xmas2025.all.skye.1200x800.jpg
+Already exists: ./2025/img/xmas2025.ean.aber.1200x800.jpg
+Already exists: ./2025/img/xmas2025.nbaef.algo.1200x800.jpg
+Already exists: ./2025/img/xmas2025.fred.alps.1200x800.jpg
+Already exists: ./2025/img/alma25-1200x800.jpg
+Already exists: ./2025/img/nell25-1200x800.jpg
+Already exists: ./2025/img/xmas2025.nell.skye.1200x800.jpg
+Already exists: ./2025/img/xmas2025.all.home.1200x800.jpg
+Already exists: ./2025/img/xmas2025.all.algo.1200x800.jpg
+Already exists: ./2025/img/xmas2025.ae.mary.1200x800.jpg
+Already exists: ./2025/img/xmas2025.ena.gbay.1200x800.jpg
+Already exists: ./2025/img/xmas2025.fred.algo.1200x800.jpg
+Already exists: ./2025/img/xmas2025.alma.aber.1200x800.jpg
+Already exists: ./2025/img/xmas2025.jbf.univ.1200x800.jpg
+Already exists: ./2025/img/xmas2025.efna.skye.1200x800.jpg
+Already exists: ./2025/img/nell-dykes-2025-1200x800.jpg
+Already exists: ./2024/img/241013-1309'15 iPhone-12pro [0781].ex-261228-1827.1200x800.jpg
+Already exists: ./2024/img/240815-1031'45 iPhone-12pro [9268].ex-261228-1827.1200x800.jpg
+Already exists: ./2024/img/240408-1331'15 iPhone-12pro [5562].ex-261228-1827.1200x800.jpg
+Already exists: ./2024/img/240815-0807'06 iPhone-12pro [9252].ex-261228-1827.1200x800.jpg
+Already exists: ./2024/img/241027-1310'42 iPhone-12pro [1104].ex-261228-1827.1200x800.jpg
+Already exists: ./2024/img/240224-1156'20 iPhone-12pro [4419].ex-261228-1827.1200x800.jpg
+Already exists: ./2024/img/240922-1205'37 iPhone-12pro [0503].ex-261228-1827.800x1200.jpg
+Already exists: ./2024/img/240626-2036'30 iPhone-12pro [7134].ex-261228-1827.1200x800.jpg
+Already exists: ./2024/img/241125-1157'46 iPhone-12pro [1388].ex-261228-1827.1200x800.jpg
+Already exists: ./2024/img/nell-dykes-2024-1200x800.jpg
+Already exists: ./2024/img/241013-1615'45 iPhone-12pro [0819].ex-261228-1827.1200x800.jpg
+Already exists: ./2024/img/241230-1245'05 iPhone-12pro [2058].ex-261228-1827.1200x800.jpg
+Already exists: ./2024/img/240822-1848'41 iPhone-12pro [9440].ex-261228-1827.1200x800.jpg
+Already exists: ./2024/img/240224-1156'12 iPhone-12pro [4417].ex-261228-1827.1200x800.jpg
+Already exists: ./2024/img/240411-1114'11 iPhone-12pro [5798].ex-261228-1827.1200x800.jpg
+Already exists: ./2024/img/240812-1645'43 tg-6 [8973].ex-261228-1827.1200x800.jpg
+Already exists: ./2024/img/240822-1756'46 iPhone-12pro [9421].ex-261228-1827.1200x800.jpg
+Already exists: ./2024/img/240826-0950'59 iPhone-12pro [9474].ex-261228-1827.1200x800.jpg
+Already exists: ./2024/img/240826-1648'27 iPhone-12pro [9529].ex-261228-1827.1200x800.jpg
+Already exists: ./2024/img/240811-2058'55 iPhone-12pro [8856].ex-261228-1827.1200x800.jpg
+Already exists: ./2024/img/240714-1353'04 iPhone-12pro [7507].ex-261228-1827.1200x800.jpg
+Already exists: ./2024/img/240826-1719'43 iPhone-12pro [9538].ex-261228-1827.1200x800.jpg
+Already exists: ./2024/img/alma-dykes-2024-1200x800.jpg
+Already exists: ./2024/img/240921-1557'10 iPhone-12pro [0498].ex-261228-1827.800x1200.jpg
+Already exists: ./2024/img/241026-1147'21 iPhone-12pro [0986].ex-261228-1827.1200x800.jpg
+Already exists: ./2024/img/240811-2058'36 iPhone-12pro [8855].ex-261228-1827.1200x800.jpg
+Already exists: ./2024/img/240527-1550'56 iPhone-12pro [6597].ex-261228-1827.1200x800.jpg
+Already exists: ./2024/img/240412-1844'01 iPhone-12pro [5926].ex-261228-1827.1200x800.jpg
+Already exists: ./2024/img/240815-0802'10 iPhone-12pro [9249].ex-261228-1827.1200x800.jpg
+Already exists: ./2024/img/240806-0900'37 tg-6 [8291].ex-261228-1827.1200x800.jpg
+Already exists: ./2024/img/240425-2219'08 81240b6e-81e9-4c99-8e2d-0485e735f702.ex-261228-1827.800x1200.jpg
+Already exists: ./2024/img/240411-1103'09 iPhone-12pro [5794].ex-261228-1827.1200x800.jpg
+Already exists: ./2024/img/240803-1343'34 iPhone-12pro [8051].ex-261228-1827.800x1200.jpg
+Already exists: ./2024/img/240527-1542'31 iPhone-12pro [6591].ex-261228-1827.1200x800.jpg
+Already exists: ./2023/img/xmas2023.familyStAgnes.1200x800.jpg
+Already exists: ./2023/img/alma23-1200x800.jpg
+Already exists: ./2023/img/xmas2023.nellAlma.1200x800.jpg
+Already exists: ./2023/img/nell23-1200x800.jpg
+Already exists: ./2023/img/xmas2023.familyPolruan.1200x800.jpg
+Already exists: ./2023/img/xmas2023.fred.1200x800.jpg
+Already exists: ./2023/img/xmas2023.card.800x1200.jpg
+Already exists: ./2023/img/xmas2023.alma.1200x800.jpg
+Already exists: ./2023/img/xmas2023.familyRoaches.1200x800.jpg
+Already exists: ./2023/img/xmas2023.nell.1200x800.jpg
+Already exists: ./2023/img/fred23-1200x800.jpg
+Already exists: ./2023/img/xmas2023.brook.1200x800.jpg
+Already exists: ./2023/img/xmas2023.familyOxford.1200x800.jpg
+Already exists: ./2023/img/xmas2023.familyTrenoweth.1200x800.jpg
+Already exists: ./2023/img/brook23-1200x800.jpg
+Already exists: ./2015/img/xmas2015.allFour.p4.1200x800.jpg
+Already exists: ./2015/img/fred15-1200x800.jpg
+Already exists: ./2015/img/xmas2015.allFour.p1.1200x800.jpg
+Already exists: ./2015/img/xmas2015.indiv.iko.1200x800.jpg
+Already exists: ./2015/img/xmas2015.allFour.p2.1200x800.jpg
+Already exists: ./2015/img/xmas2015.indiv.nell.1200x800.jpg
+Already exists: ./2015/img/xmas2015.indiv.alma.1200x800.jpg
+Already exists: ./2015/img/xmas2015.indiv.fred.1200x800.jpg
+Already exists: ./2015/img/alma15-1200x800.jpg
+Already exists: ./2015/img/iko15-1200x800.jpg
+Already exists: ./2015/img/nell15-1200x800.jpg
+Already exists: ./2015/img/xmas2015.allFour.p3.1200x800.jpg
+Already exists: ./2012/img/nellAlma-v2-nell.800x1200.jpg
+Already exists: ./2012/img/iko12-1200x800.jpg
+Already exists: ./2012/img/olympic2012-card1.800x1200.jpg
+Already exists: ./2012/img/xmas2012-fred.1200x800.jpg
+Already exists: ./2012/img/fred12-1200x800.jpg
+Already exists: ./2012/img/nellAlma-v2-alma.800x1200.jpg
+Already exists: ./2012/img/xmas2012-iko.1200x800.jpg
+Already exists: ./2012/img/olympic2012-card2.800x1200.jpg
+Already exists: ./2008/img/iko08-1200x800.jpg
+Already exists: ./2008/img/fred08-1200x800.jpg
+Already exists: ./2006/img/fred06-1200x800.jpg
+Already exists: ./2006/img/iko06-1200x800.jpg
+Already exists: ./2007/img/iko07-1200x800.jpg
+Already exists: ./2007/img/fred07-1200x800.jpg
+Already exists: ./2009/img/fred09-1200x800.jpg
+Already exists: ./2009/img/iko09-1200x800.jpg
+Already exists: ./2017/img/xmas2017.family.polruan.1200x800.jpg
+Already exists: ./2017/img/alma17-1200x800.jpg
+Already exists: ./2017/img/iko17-1200x800.jpg
+Already exists: ./2017/img/nell17-1200x800.jpg
+Already exists: ./2017/img/xmas2017.family.beaconHill.1200x800.jpg
+Already exists: ./2017/img/xmas2017.family.cumbria.1200x800.jpg
+Already exists: ./2017/img/xmas2017.family.gwithian.1200x800.jpg
+Already exists: ./2017/img/fred17-1200x800.jpg
+Already exists: ./2017/img/xmas2017.family.stDavids.1200x800.jpg
+Already exists: ./2017/img/xmas2017.family.tresco.1200x800.jpg
+Already exists: ./2010/img/fred10-1200x800.jpg
+Already exists: ./2010/img/iko10-1200x800.jpg
+Already exists: ./2026/img/260408-1134'39 iPhone-12pro [4739].ex-261228-1725.1200x800.jpg
+Already exists: ./2026/img/nell26-1200x800.jpg
+Already exists: ./2026/img/260731-1919'20 iPhone-12pro [9103].ex-261228-1725.1200x800.jpg
+Already exists: ./2026/img/260721-1254'45 iPhone-12pro [7624].ex-261228-1725.1200x800.jpg
+Already exists: ./2026/img/260406-1827'27 iPhone-12pro [4513].ex-261228-1725.1200x800.jpg
+Already exists: ./2026/img/alma26-1200x800.jpg
+Already exists: ./2026/img/260729-0831'23 iPhone-12pro [8611].ex-261228-1725.1200x800.jpg
+Already exists: ./2026/img/260109-1114'36 iPhone-12pro [3044].ex-261228-1725.1200x800.jpg
+Already exists: ./2026/img/260721-1216'35 iPhone-12pro [7607].ex-261228-1725.1200x800.jpg
+Already exists: ./2026/img/260727-1105'31 iPhone-12pro [8372].ex-261228-1725.1200x800.jpg
+Already exists: ./2026/img/260109-1404'02 iPhone-12pro [3116].ex-261228-1725.800x1200.jpg
+Already exists: ./2026/img/260408-1208'36 iPhone-12pro [4765].ex-261228-1725.1200x800.jpg
+Already exists: ./2026/img/260725-1337'10 iPhone-12pro [8126].ex-261228-1725.1200x800.jpg
+Already exists: ./2026/img/260727-1109'12 iPhone-12pro [8375].ex-261228-1725.1200x800.jpg
+Already exists: ./2026/img/260724-1014'30 iPhone-12pro [7920].ex-261228-1725.1200x800.jpg
+Already exists: ./2026/img/260731-0859'26 iPhone-12pro [8988].ex-261228-1725.1200x800.jpg
+Already exists: ./2026/img/260816-0959'22 iPhone-12pro [9518].ex-261228-1725.1200x800.jpg
+Already exists: ./2026/img/260727-1226'06 iPhone-12pro [8404].ex-261228-1725.1200x800.jpg
+Already exists: ./2026/img/260718-2045'38 iPhone-12pro [7339].ex-261228-1725.800x1200.jpg
+Already exists: ./2026/img/260812-1907'00 iPhone-12pro [9387].ex-261228-1725.800x1200.jpg
+Already exists: ./2026/img/260405-1139'50 iPhone-12pro [4421].ex-261228-1725.1200x800.jpg
+Already exists: ./2026/img/260724-1014'42 iPhone-12pro [7921].ex-261228-1725.1200x800.jpg
+Already exists: ./2026/img/260726-1158'12 iPhone-12pro [8254].ex-261228-1725.1200x800.jpg
+Already exists: ./2026/img/260727-1816'39 iPhone-12pro [8445].ex-261228-1725.1200x800.jpg
+Already exists: ./2026/img/260816-0834'21 iPhone-12pro [9507].ex-261228-1725.1200x800.jpg
+Already exists: ./2026/img/260812-1944'24 iPhone-12pro [9415].ex-261228-1725.800x1200.jpg
+Already exists: ./2026/img/260725-1347'07 iPhone-12pro [8195].ex-261228-1725.1200x800.jpg
+Already exists: ./2026/img/260724-1131'49 iPhone-12pro [7969].ex-261228-1725.1200x800.jpg
+Already exists: ./2026/img/260821-2012'12 iPhone-12pro [9791].ex-261228-1725.1200x800.jpg
+Already exists: ./2026/img/260727-1002'01 iPhone-12pro [8348].ex-261228-1725.1200x800.jpg
+Already exists: ./2026/img/260731-1927'39 iPhone-12pro [9109].ex-261228-1725.1200x800.jpg
+Already exists: ./2026/img/260730-0754'07 iPhone-12pro [8801].ex-261228-1725.1200x800.jpg
+Already exists: ./2026/img/260727-0853'11 iPhone-12pro [8324].ex-261228-1725.1200x800.jpg
+Already exists: ./2026/img/260109-1404'29 iPhone-12pro [3118].ex-261228-1725.800x1200.jpg
+Already exists: ./2026/img/260727-1108'33 iPhone-12pro [8374].ex-261228-1725.1200x800.jpg
+Already exists: ./2026/img/260719-1009'44 iPhone-12pro [7365].ex-261228-1725.1200x800.jpg
+Already exists: ./2026/img/260107-1249'06 iPhone-12pro [2833].ex-261228-1725.1200x800.jpg
+Already exists: ./2026/img/260404-1005'38 iPhone-12pro [4301].ex-261228-1725.1200x800.jpg
+Already exists: ./2026/img/260727-1007'20 iPhone-12pro [8351].ex-261228-1725.1200x800.jpg
+Already exists: ./2026/img/260731-0815'22 iPhone-12pro [8945].ex-261228-1725.1200x800.jpg
+Already exists: ./2019/img/fred19-1200x800.jpg
+Already exists: ./2019/img/xmas2019.allFour.AGNES.1200x800.jpg
+Already exists: ./2019/img/xmas2019.allFour.SWING.1200x800.jpg
+Already exists: ./2019/img/xmas2019.allFour.KAYAK.1200x800.jpg
+Already exists: ./2019/img/xmas2019.allFour.TARN.1200x800.jpg
+Already exists: ./2019/img/xmas2019.allFour.DEVOK.1200x800.jpg
+Already exists: ./2019/img/xmas2019.allFour.SNWDN.1200x800.jpg
+Already exists: ./2019/img/xmas2019.allFour.NEVIS.1200x800.jpg
+Already exists: ./2019/img/xmas2019.allFour.GABLE.1200x800.jpg
+Already exists: ./2019/img/alma19-1200x800.jpg
+Already exists: ./2019/img/iko19-1200x800.jpg
+Already exists: ./2019/img/xmas2019.allFour.BURY.1200x800.jpg
+Already exists: ./2019/img/nell19-1200x800.jpg
+Already exists: ./2019/img/xmas2019.allFour.MARTIN.1200x800.jpg
+Already exists: ./2019/img/threePeaksChallenge2019.800x1200.jpg
+Already exists: ./2021/img/xmas2021.family.v1.1200x800.jpg
+Already exists: ./2021/img/xmas2021.cats.v1.1200x800.jpg
+Already exists: ./2021/img/xmas2021.llynGwynant.v1.1200x800.jpg
+Already exists: ./2021/img/fred21-1200x800.jpg
+Already exists: ./2021/img/xmas2021.skate.v1.1200x800.jpg
+Already exists: ./2021/img/xmas2021.lantic.v1.1200x800.jpg
+Already exists: ./2021/img/xmas2021.pelistry.v2.1200x800.jpg
+Already exists: ./2021/img/xmas2021.snow.v1.1200x800.jpg
+Already exists: ./2021/img/xmas2021.pelistry.v1.1200x800.jpg
+Already exists: ./2021/img/xmas2021.llynHafod.v1.1200x800.jpg
+Already exists: ./2021/img/alma21-1200x800.jpg
+Already exists: ./2021/img/iko21-1200x800.jpg
+Already exists: ./2021/img/nell21-1200x800.jpg
+Already exists: ./2021/img/xmas2021.emma.v1.1200x800.jpg
+Already exists: ./2020/img/fred20-1200x800.1200x800.jpg
+Already exists: ./2020/img/nell20-1200x800.1200x800.jpg
+Already exists: ./2020/img/xmas2020.nell.1200x800.jpg
+Already exists: ./2020/img/nell20-1200x800.jpg
+Already exists: ./2020/img/xmas2020.cards.v3.800x1200.jpg
+Already exists: ./2020/img/iko20-1200x800.jpg
+Already exists: ./2020/img/iko20-1200x800.1200x800.jpg
+Already exists: ./2020/img/alma20-1200x800.jpg
+Already exists: ./2020/img/xmas2020.lockDown.288.800x1200.jpg
+Already exists: ./2020/img/xmas2020.boysBikes.1200x800.jpg
+Already exists: ./2020/img/xmas2020.family.1200x800.jpg
+Already exists: ./2020/img/xmas2020.cards.v1.800x1200.jpg
+Already exists: ./2020/img/xmas2020.fred.1200x800.jpg
+Already exists: ./2020/img/xmas2020.FINA.1200x800.jpg
+Already exists: ./2020/img/xmas2020.iko.1200x800.jpg
+Already exists: ./2020/img/xmas2020.alma.1200x800.jpg
+Already exists: ./2020/img/xmas2020.rockers.1200x800.jpg
+Already exists: ./2020/img/xmas2020.boysPaddle.1200x800.jpg
+Already exists: ./2020/img/alma20-1200x800.1200x800.jpg
+Already exists: ./2020/img/fred20-1200x800.jpg
+Already exists: ./2020/img/xmas2020.girlsBikes.1200x800.jpg
+Created: ./2018/img/xmas2018.allFour.pic15.1200x800.jpg
+Created: ./2018/img/xmas2018.allFour.pic09.1200x800.jpg
+Created: ./2018/img/xmas2018.allFour.pic05.1200x800.jpg
+Already exists: ./2018/img/nell18-1200x800.jpg
+Already exists: ./2018/img/iko18-1200x800.jpg
+Created: ./2018/img/xmas2018.allFour.pic10.1200x800.jpg
+Already exists: ./2018/img/alma18-1200x800.jpg
+Created: ./2018/img/xmas2018.allFour.pic13.1200x800.jpg
+Created: ./2018/img/xmas2018.allFour.pic06.1200x800.jpg
+Created: ./2018/img/xmas2018.allFour.pic03.1200x800.jpg
+Created: ./2018/img/xmas2018.allFour.pic11.1200x800.jpg
+Created: ./2018/img/xmas2018.allFour.pic04.1200x800.jpg
+Created: ./2018/img/xmas2018.allFour.pic01.1200x800.jpg
+Created: ./2018/img/xmas2018.allFour.pic08.1200x800.jpg
+Created: ./2018/img/xmas2018.allFour.pic14.1200x800.jpg
+Already exists: ./2018/img/fred18-1200x800.jpg
+Created: ./2018/img/xmas2018.allFour.pic02.1200x800.jpg
+Created: ./2018/img/xmas2018.allFour.pic07.1200x800.jpg
+Created: ./2018/img/xmas2018.allFour.pic12.1200x800.jpg
+Already exists: ./2011/img/iko11-1200x800.jpg
+Already exists: ./2011/img/fred11-1200x800.jpg
+Created: ./2016/img/xmas2016.allFour.06.1200x800.jpg
+Created: ./2016/img/xmas2016.allFour.03.1200x800.jpg
+Already exists: ./2016/img/fred16-1200x800.jpg
+Created: ./2016/img/xmas2016.allFour.05.1200x800.jpg
+Created: ./2016/img/xmas2016.allFour.02.1200x800.jpg
+Created: ./2016/img/xmas2016.allFour.07.1200x800.jpg
+Already exists: ./2016/img/nell16-1200x800.jpg
+Already exists: ./2016/img/iko16-1200x800.jpg
+Already exists: ./2016/img/alma16-1200x800.jpg
+Created: ./2016/img/xmas2016.allFour.04.1200x800.jpg
+Created: ./2016/img/xmas2016.allFour.01.1200x800.jpg
+Created: ./2016/img/xmas2016.allFour.08.1200x800.jpg
+
+Finished creating lightbox images.
