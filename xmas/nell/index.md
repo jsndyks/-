@@ -13,49 +13,61 @@
 
 ## nell
 
-<div class="topTitle" width="80%" style="margin-top:0.5em; margin-bottom:0.5em">
-<a href="../2013/nell13-3600x2400.jpg"><img src="../2013/nell13-3600x2400.jpg" style="border:none"/></a>
-</div>
-<div class="topTitle" width="80%" style="margin-top:0.5em; margin-bottom:0.5em">
-<a href="../2014/nell14-3600x2400.jpg"><img src="../2014/nell14-3600x2400.jpg" style="border:none"/></a>
-</div>
-<div class="topTitle" width="80%" style="margin-top:0.5em; margin-bottom:0.5em">
-<a href="../2015/nell15-3600x2400.jpg"><img src="../2015/nell15-3600x2400.jpg" style="border:none"/></a>
-</div>
-<div class="topTitle" width="80%" style="margin-top:0.5em; margin-bottom:0.5em">
-<a href="../2016/nell16-3600x2400.jpg"><img src="../2016/nell16-3600x2400.jpg" style="border:none"/></a>
-</div>
-<div class="topTitle" width="80%" style="margin-top:0.5em; margin-bottom:0.5em">
-<a href="../2017/nell17-3600x2400.jpg"><img src="../2017/nell17-3600x2400.jpg" style="border:none"/></a>
-</div>
-<div class="topTitle" width="80%" style="margin-top:0.5em; margin-bottom:0.5em">
-<a href="../2018/nell18-3600x2400.jpg"><img src="../2018/nell18-3600x2400.jpg" style="border:none"/></a>
-</div>
-<div class="topTitle" width="80%" style="margin-top:0.5em; margin-bottom:0.5em">
-<a href="../2019/nell19-3600x2400.jpg"><img src="../2019/nell19-3600x2400.jpg" style="border:none"/></a>
-</div>
-<div class="topTitle" width="80%" style="margin-top:0.5em; margin-bottom:0.5em">
-<a href="../2020/nell20-3600x2400.jpg"><img src="../2020/nell20-3600x2400.jpg" style="border:none"/></a>
-</div>
-<div class="topTitle" width="80%" style="margin-top:0.5em; margin-bottom:0.5em">
-<a href="../2021/nell21-3600x2400.jpg"><img src="../2021/nell21-3600x2400.jpg" style="border:none"/></a>
-</div>
-<div class="topTitle" width="80%" style="margin-top:0.5em; margin-bottom:0.5em">
-<a href="../2022/nell22-3600x2400.jpg"><img src="../2022/nell22-3600x2400.jpg" style="border:none"/></a>
-</div>
-<div class="topTitle" width="80%" style="margin-top:0.5em; margin-bottom:0.5em">
-<a href="../2023/nell23-3600x2400.jpg"><img src="../2023/nell23-3600x2400.jpg" style="border:none"/></a>
-</div>
-<div class="topTitle" width="80%" style="margin-top:0.5em; margin-bottom:0.5em">
-<a href="../2024/nell-dykes-2024-3600x2400.jpg"><img src="../2024/nell-dykes-2024-900x600.jpg" style="border:none"/></a>
-</div>
-<div class="topTitle" width="80%" style="margin-top:0.5em; margin-bottom:0.5em">
-<a href="../2025/nell25-3600x2400.jpg"><img src="../2025/nell25-900x600.jpg" style="border:none"/></a>
-</div>
-<div class="topTitle" width="80%" style="margin-top:0.5em; margin-bottom:0.5em">
-<a href="../2026/nell26-3600x2400.jpg"><img src="../2026/nell26-900x600.jpg" style="border:none"/></a>
+<div class="imgLink">
+<a href="../2013/nell13-3600x2400.jpg"><img src="../2013/img/nell13-900x600.jpg" style="border:none"/></a>
 </div>
 
+<div class="imgLink">
+<a href="../2014/nell14-3600x2400.jpg"><img src="../2014/img/nell14-900x600.jpg" style="border:none"/></a>
+</div>
+
+<div class="imgLink">
+<a href="../2015/nell15-3600x2400.jpg"><img src="../2015/img/nell15-900x600.jpg" style="border:none"/></a>
+</div>
+
+<div class="imgLink">
+<a href="../2016/nell16-3600x2400.jpg"><img src="../2016/img/nell16-900x600.jpg" style="border:none"/></a>
+</div>
+
+<div class="imgLink">
+<a href="../2017/nell17-3600x2400.jpg"><img src="../2017/img/nell17-900x600.jpg" style="border:none"/></a>
+</div>
+
+<div class="imgLink">
+<a href="../2018/nell18-3600x2400.jpg"><img src="../2018/img/nell18-900x600.jpg" style="border:none"/></a>
+</div>
+
+<div class="imgLink">
+<a href="../2019/nell19-3600x2400.jpg"><img src="../2019/img/nell19-900x600.jpg" style="border:none"/></a>
+</div>
+
+<div class="imgLink">
+<a href="../2020/nell20-3600x2400.jpg"><img src="../2020/img/nell20-900x600.jpg" style="border:none"/></a>
+</div>
+
+<div class="imgLink">
+<a href="../2021/nell21-3600x2400.jpg"><img src="../2021/img/nell21-900x600.jpg" style="border:none"/></a>
+</div>
+
+<div class="imgLink">
+<a href="../2022/nell22-3600x2400.jpg"><img src="../2022/img/nell22-900x600.jpg" style="border:none"/></a>
+</div>
+
+<div class="imgLink">
+<a href="../2023/nell23-3600x2400.jpg"><img src="../2023/img/nell23-900x600.jpg" style="border:none"/></a>
+</div>
+
+<div class="imgLink">
+<a href="../2024/nell-dykes-2024-3600x2400.jpg"><img src="../2024/img/nell-dykes-2024-900x600.jpg" style="border:none"/></a>
+</div>
+
+<div class="imgLink">
+<a href="../2025/nell25-3600x2400.jpg"><img src="../2025/img/nell25-900x600.jpg" style="border:none"/></a>
+</div>
+
+<div class="imgLink">
+<a href="../2026/nell26-3600x2400.jpg"><img src="../2026/img/nell26-900x600.jpg" style="border:none"/></a>
+</div>
 
 ---
 
