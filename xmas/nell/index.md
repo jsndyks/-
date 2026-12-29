@@ -58,7 +58,7 @@
 </div>
 
 <div class="imgLink">
-<a href="../2024/nell-dykes-2024-3600x2400.jpg"><img src="../2024/img/nell-dykes-2024-900x600.jpg" style="border:none"/></a>
+<a href="../2024/nell24-3600x2400.jpg"><img src="../2024/img/nell24-900x600.jpg" style="border:none"/></a>
 </div>
 
 <div class="imgLink">

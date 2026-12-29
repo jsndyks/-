@@ -30,15 +30,14 @@ First up, Nell and Alma's monthly photos.<br/>
 #### &raquo; ALMA
 
 <div class="imgLink">
-<a href="./alma-dykes-2024-3600x2400.jpg"><img src="alma-dykes-2024-900x600.jpg" /></a>
+<a href="./alma24-3600x2400.jpg"><img src="./img/alma24-900x600.jpg"/></a>
 </div>
 
 #### &raquo; NELL
 
 <div class="imgLink">
-<a href="./nell-dykes-2024-3600x2400.jpg"><img src="nell-dykes-2024-900x600.jpg" /></a>
+<a href="./nell24-3600x2400.jpg"><img src="./img/nell24-900x600.jpg"/></a>
 </div>
-
 
 <!---
 #### &raquo; BROOK

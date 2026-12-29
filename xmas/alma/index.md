@@ -53,7 +53,7 @@
 <a href="../2023/alma23-3600x2400.jpg"><img src="../2023/img/alma23-900x600.jpg" style="border:none"/></a>
 </div>
 <div class="imgLink">
-<a href="../2024/alma-dykes-24-3600x2400.jpg"><img src="../2024/img/alma-dykes-24-900x600.jpg" style="border:none"/></a>
+<a href="../2024/alma24-3600x2400.jpg"><img src="../2024/img/alma24-900x600.jpg" style="border:none"/></a>
 </div>
 <div class="imgLink">
 <a href="../2025/alma25-3600x2400.jpg"><img src="../2025/img/alma25-900x600.jpg" style="border:none"/></a>

@@ -24,15 +24,14 @@ Alma and Nell became teenagers in mid-December.
 #### &raquo; ALMA
 
 <div class="imgLink">
-<a href="./alma25-3600x2400.jpg"><img src="alma25-900x600.jpg" style="border:none"/></a>
+<a href="./alma25-3600x2400.jpg"><img src="./img/alma25-900x600.jpg" style="border:none"/></a>
 </div>
 
 #### &raquo; NELL
 
 <div class="imgLink">
-<a href="./nell25-900x600.jpg"><img src="nell25-900x600.jpg" style="border:none"/></a>
+<a href="./nell25-3600x2400.jpg"><img src="./img/nell25-900x600.jpg" style="border:none"/></a>
 </div>
-
 
 <!---
 #### &raquo; BROOK

@@ -25,15 +25,14 @@ Happy Birthday, 12th December 2026.
 #### &raquo; ALMA
 
 <div class="imgLink">
-<a href="./alma26-3600x2400.jpg"><img src="alma26-900x600.jpg"/></a>
+<a href="./alma26-3600x2400.jpg"><img src="./img/alma26-900x600.jpg"/></a>
 </div>
 
 #### &raquo; NELL
 
 <div class="imgLink">
-<a href="./nell26-3600x2400.jpg"><img src="nell26-900x600.jpg"/></a>
+<a href="./nell26-3600x2400.jpg"><img src="./img/nell26-900x600.jpg"/></a>
 </div>
-
 
 <!---
 #### &raquo; BROOK
