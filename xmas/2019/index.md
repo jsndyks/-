@@ -24,26 +24,26 @@ Alma and Nell are seven, Fred and Iko are thirteen.
 
 #### &raquo; ALMA
 
-<div class="topTitle" width="80%" style="margin-top:0.5em; margin-bottom:0.5em">
-<a href="./alma19-3600x2400.jpg"><img src="alma19-3600x2400.jpg" style="border:none"/></a>
+<div class="imgLink">
+<a href="./alma19-3600x2400.jpg"><img src="./img/alma19-900x600.jpg" style="border:none"/></a>
 </div>
 
 #### &raquo; NELL
 
-<div class="topTitle" width="80%" style="margin-top:0.5em; margin-bottom:0.5em">
-<a href="./nell19-3600x2400.jpg"><img src="nell19-3600x2400.jpg" style="border:none"/></a>
+<div class="imgLink">
+<a href="./nell19-3600x2400.jpg"><img src="./img/nell19-900x600.jpg" style="border:none"/></a>
 </div>
 
 #### &raquo; IKO
 
-<div class="topTitle" width="80%" style="margin-top:0.5em; margin-bottom:0.5em">
-<a href="./iko19-3600x2400.jpg"><img src="iko19-3600x2400.jpg" style="border:none"/></a>
+<div class="imgLink">
+<a href="./iko19-3600x2400.jpg"><img src="./img/iko19-900x600.jpg" style="border:none"/></a>
 </div>
 
 #### &raquo; FRED
 
-<div class="topTitle" width="80%" style="margin-top:0.5em; margin-bottom:0.5em">
-<a href="./fred19-3600x2400.jpg"><img src="fred19-3600x2400.jpg" style="border:none"/></a>
+<div class="imgLink">
+<a href="./fred19-3600x2400.jpg"><img src="./img/fred19-900x600.jpg" style="border:none"/></a>
 </div>
 
 ### Pics of The Year
@@ -51,44 +51,44 @@ Alma and Nell are seven, Fred and Iko are thirteen.
 And each year we try to find some pictures that show what we have been up to during the good times: family adventures in some of our favourite places.<br/>Holidays, weekend walks, bike rides, trips to nice places and sometimes just messing around in the garden.<br/>
 I take hundreds, thousands of photos, and try to limit it to _ten_ that vary a little in terms of the people, times and places  that are captured ...
 
-<div class="topTitle" width="80%" style="margin-top:0.5em; margin-bottom:0.5em">
-<a href="xmas2019.allFour.GABLE.jpg"><img src="xmas2019.allFour.GABLE.jpg" style="border:dashed #e0e0e0 1px"/></a>
+<div class="imgLink">
+<a href="xmas2019.allFour.GABLE.jpg"><img src="./img/xmas2019.allFour.GABLE.900x600.jpg" style="border:dashed #e0e0e0 1px"/></a>
 </div>
 
-<div class="topTitle" width="80%" style="margin-top:0.5em; margin-bottom:0.5em">
-<a href="xmas2019.allFour.TARN.jpg"><img src="xmas2019.allFour.TARN.jpg" style="border:dashed #e0e0e0 1px"/></a>
+<div class="imgLink">
+<a href="xmas2019.allFour.TARN.jpg"><img src="./img/xmas2019.allFour.TARN.900x600.jpg" style="border:dashed #e0e0e0 1px"/></a>
 </div>
 
-<div class="topTitle" width="80%" style="margin-top:0.5em; margin-bottom:0.5em">
-<a href="xmas2019.allFour.DEVOK.jpg"><img src="xmas2019.allFour.DEVOK.jpg" style="border:dashed #e0e0e0 1px"/></a>
+<div class="imgLink">
+<a href="xmas2019.allFour.DEVOK.jpg"><img src="./img/xmas2019.allFour.DEVOK.900x600.jpg" style="border:dashed #e0e0e0 1px"/></a>
 </div>
 
-<div class="topTitle" width="80%" style="margin-top:0.5em; margin-bottom:0.5em">
-<a href="xmas2019.allFour.KAYAK.jpg"><img src="xmas2019.allFour.KAYAK.jpg" style="border:dashed #e0e0e0 1px"/></a>
+<div class="imgLink">
+<a href="xmas2019.allFour.KAYAK.jpg"><img src="./img/xmas2019.allFour.KAYAK.900x600.jpg" style="border:dashed #e0e0e0 1px"/></a>
 </div>
 
-<div class="topTitle" width="80%" style="margin-top:0.5em; margin-bottom:0.5em">
-<a href="xmas2019.allFour.MARTN.jpg"><img src="xmas2019.allFour.MARTN.jpg" style="border:dashed #e0e0e0 1px"/></a>
+<div class="imgLink">
+<a href="./xmas2019.allFour.MARTIN.jpg"><img src="./img/xmas2019.allFour.MARTIN.900x600.jpg" style="border:dashed #e0e0e0 1px"/></a>
 </div>
 
-<div class="topTitle" width="80%" style="margin-top:0.5em; margin-bottom:0.5em">
-<a href="xmas2019.allFour.BURY.jpg"><img src="xmas2019.allFour.BURY.jpg" style="border:dashed #e0e0e0 1px"/></a>
+<div class="imgLink">
+<a href="xmas2019.allFour.BURY.jpg"><img src="./img/xmas2019.allFour.BURY.900x600.jpg" style="border:dashed #e0e0e0 1px"/></a>
 </div>
 
-<div class="topTitle" width="80%" style="margin-top:0.5em; margin-bottom:0.5em">
-<a href="xmas2019.allFour.AGNES.jpg"><img src="xmas2019.allFour.AGNES.jpg" style="border:dashed #e0e0e0 1px"/></a>
+<div class="imgLink">
+<a href="xmas2019.allFour.AGNES.jpg"><img src="./img/xmas2019.allFour.AGNES.900x600.jpg" style="border:dashed #e0e0e0 1px"/></a>
 </div>
 
-<div class="topTitle" width="80%" style="margin-top:0.5em; margin-bottom:0.5em">
-  <a href="xmas2019.allFour.SWING.jpg"><img src="xmas2019.allFour.SWING.jpg" style="border:dashed #e0e0e0 1px"/></a>
+<div class="imgLink">
+  <a href="xmas2019.allFour.SWING.jpg"><img src="./img/xmas2019.allFour.SWING.900x600.jpg" style="border:dashed #e0e0e0 1px"/></a>
 </div>
 
-<div class="topTitle" width="80%" style="margin-top:0.5em; margin-bottom:0.5em">
-<a href="xmas2019.allFour.NEVIS.jpg"><img src="xmas2019.allFour.NEVIS.jpg" style="border:dashed #e0e0e0 1px"/></a>
+<div class="imgLink">
+<a href="xmas2019.allFour.NEVIS.jpg"><img src="./img/xmas2019.allFour.NEVIS.900x600.jpg" style="border:dashed #e0e0e0 1px"/></a>
 </div>
 
-<div class="topTitle" width="80%" style="margin-top:0.5em; margin-bottom:0.5em">
-<a href="xmas2019.allFour.SNWDN.jpg"><img src="xmas2019.allFour.SNWDN.jpg" style="border:dashed #e0e0e0 1px"/></a>
+<div class="imgLink">
+<a href="xmas2019.allFour.SNWDN.jpg"><img src="./img/xmas2019.allFour.SNWDN.900x600.jpg" style="border:dashed #e0e0e0 1px"/></a>
 </div>
 
 ---
@@ -99,8 +99,8 @@ You might have noticed that this year we celebrated Emma's 50th birthday by 'tra
 
 Alma &amp; Nell didn't come to Scotland but were brilliant in ascending the monstrous Scafell Pike and the busy Yr-Wyddfa ... 
 
-<div class="topTitle" width="80%" style="margin-top:0.5em; margin-bottom:0.5em">
-<a href="threePeaksChallenge2019.jpg"><img src="threePeaksChallenge2019.jpg" style="border:dashed #e0e0e0 1px"/></a>
+<div class="imgLink">
+<a href="threePeaksChallenge2019.jpg"><img src="./img/threePeaksChallenge2019.600x900.jpg" style="border:dashed #e0e0e0 1px"/></a>
 </div>
 
 

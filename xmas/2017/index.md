@@ -24,26 +24,26 @@ Alma and Nell are five and have started school, Fred and Iko are eleven and are 
 
 #### &raquo; ALMA
 
-<div class="topTitle" width="80%" style="margin-top:0.5em; margin-bottom:0.5em">
-<a href="./alma17-3600x2400.jpg"><img src="alma17-3600x2400.jpg" style="border:none"/></a>
+<div class="imgLink">
+<a href="./alma17-3600x2400.jpg"><img src="./img/alma17-900x600.jpg" style="border:none"/></a>
 </div>
 
 #### &raquo; NELL
 
-<div class="topTitle" width="80%" style="margin-top:0.5em; margin-bottom:0.5em">
-<a href="./nell17-3600x2400.jpg"><img src="nell17-3600x2400.jpg" style="border:none"/></a>
+<div class="imgLink">
+<a href="./nell17-3600x2400.jpg"><img src="./img/nell17-900x600.jpg" style="border:none"/></a>
 </div>
 
 #### &raquo; IKO
 
-<div class="topTitle" width="80%" style="margin-top:0.5em; margin-bottom:0.5em">
-<a href="./iko17-3600x2400.jpg"><img src="iko17-3600x2400.jpg" style="border:none"/></a>
+<div class="imgLink">
+<a href="./iko17-3600x2400.jpg"><img src="./img/iko17-900x600.jpg" style="border:none"/></a>
 </div>
 
 #### &raquo; FRED
 
-<div class="topTitle" width="80%" style="margin-top:0.5em; margin-bottom:0.5em">
-<a href="./fred17-3600x2400.jpg"><img src="fred17-3600x2400.jpg" style="border:none"/></a>
+<div class="imgLink">
+<a href="./fred17-3600x2400.jpg"><img src="./img/fred17-900x600.jpg" style="border:none"/></a>
 </div>
 
 ### Pics of The Year
@@ -51,28 +51,28 @@ Alma and Nell are five and have started school, Fred and Iko are eleven and are 
 And each year we try to find some pictures that show what we have been up to during the good times: family adventures in some of our favourite places.<br/>Holidays, weekend walks, bike rides, trips to nice places and sometimes just messing around in the garden.<br/>
 I take hundreds, thousands of photos, and try to limit it to _ten_ that vary a little in terms of the people, times and places that are captured. I only managed _six_ this year ...
 
-<div class="topTitle" width="80%" style="margin-top:0.5em; margin-bottom:0.5em">
-<a href="xmas2017.family.cumbria.jpg"><img src="xmas2017.family.cumbria.jpg" style="border:dashed #e0e0e0 1px"/></a>
+<div class="imgLink">
+<a href="xmas2017.family.cumbria.jpg"><img src="./img/xmas2017.family.cumbria.900x600.jpg" style="border:dashed #e0e0e0 1px"/></a>
 </div>
 
-<div class="topTitle" width="80%" style="margin-top:0.5em; margin-bottom:0.5em">
-<a href="xmas2017.family.beaconHill.jpg"><img src="xmas2017.family.beaconHill.jpg" style="border:dashed #e0e0e0 1px"/></a>
+<div class="imgLink">
+<a href="xmas2017.family.beaconHill.jpg"><img src="./img/xmas2017.family.beaconHill.900x600.jpg" style="border:dashed #e0e0e0 1px"/></a>
 </div>
 
-<div class="topTitle" width="80%" style="margin-top:0.5em; margin-bottom:0.5em">
-<a href="xmas2017.family.polruan.jpg"><img src="xmas2017.family.polruan .jpg" style="border:dashed #e0e0e0 1px"/></a>
+<div class="imgLink">
+<a href="xmas2017.family.polruan.jpg"><img src="./img/xmas2017.family.polruan.900x600.jpg" style="border:dashed #e0e0e0 1px"/></a>
 </div>
 
-<div class="topTitle" width="80%" style="margin-top:0.5em; margin-bottom:0.5em">
-<a href="xmas2017.family.gwithian.jpg"><img src="xmas2017.family.gwithian.jpg" style="border:dashed #e0e0e0 1px"/></a>
+<div class="imgLink">
+<a href="xmas2017.family.gwithian.jpg"><img src="./img/xmas2017.family.gwithian.900x600.jpg" style="border:dashed #e0e0e0 1px"/></a>
 </div>
 
-<div class="topTitle" width="80%" style="margin-top:0.5em; margin-bottom:0.5em">
-<a href="xmas2017.family.tresco.jpg"><img src="xmas2017.family.tresco.jpg" style="border:dashed #e0e0e0 1px"/></a>
+<div class="imgLink">
+<a href="xmas2017.family.tresco.jpg"><img src="./img/xmas2017.family.tresco.900x600.jpg" style="border:dashed #e0e0e0 1px"/></a>
 </div>
 
-<div class="topTitle" width="80%" style="margin-top:0.5em; margin-bottom:0.5em">
-<a href="xmas2017.family.stDavids.jpg"><img src="xmas2017.family.stDavids.jpg" style="border:dashed #e0e0e0 1px"/></a>
+<div class="imgLink">
+<a href="xmas2017.family.stDavids.jpg"><img src="./img/xmas2017.family.stDavids.900x600.jpg" style="border:dashed #e0e0e0 1px"/></a>
 </div>
 
 ---

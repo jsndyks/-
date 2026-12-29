@@ -13,59 +13,59 @@
 
 ## fred
 
-<div class="topTitle" width="80%" style="margin-top:0.5em; margin-bottom:0.5em">
-<a href="../2006/fred06-3600x2400.jpg"><img src="../2006/fred06-3600x2400.jpg" style="border:none"/></a>
+<div class="imgLink">
+<a href="../2006/fred06-3600x2400.jpg"><img src="../2006/img/fred06-900x600.jpg" style="border:none"/></a>
 </div>
-<div class="topTitle" width="80%" style="margin-top:0.5em; margin-bottom:0.5em">
-<a href="../2007/fred07-3600x2400.jpg"><img src="../2007/fred07-3600x2400.jpg" style="border:none"/></a>
+<div class="imgLink">
+<a href="../2007/fred07-3600x2400.jpg"><img src="../2007/img/fred07-900x600.jpg" style="border:none"/></a>
 </div>
-<div class="topTitle" width="80%" style="margin-top:0.5em; margin-bottom:0.5em">
-<a href="../2008/fred08-3600x2400.jpg"><img src="../2008/fred08-3600x2400.jpg" style="border:none"/></a>
+<div class="imgLink">
+<a href="../2008/fred08-3600x2400.jpg"><img src="../2008/img/fred08-900x600.jpg" style="border:none"/></a>
 </div>
-<div class="topTitle" width="80%" style="margin-top:0.5em; margin-bottom:0.5em">
-<a href="../2009/fred09-3600x2400.jpg"><img src="../2009/fred09-3600x2400.jpg" style="border:none"/></a>
+<div class="imgLink">
+<a href="../2009/fred09-3600x2400.jpg"><img src="../2009/img/fred09-900x600.jpg" style="border:none"/></a>
 </div>
-<div class="topTitle" width="80%" style="margin-top:0.5em; margin-bottom:0.5em">
-<a href="../2010/fred10-3600x2400.jpg"><img src="../2010/fred10-3600x2400.jpg" style="border:none"/></a>
+<div class="imgLink">
+<a href="../2010/fred10-3600x2400.jpg"><img src="../2010/img/fred10-900x600.jpg" style="border:none"/></a>
 </div>
-<div class="topTitle" width="80%" style="margin-top:0.5em; margin-bottom:0.5em">
-<a href="../2011/fred11-3600x2400.jpg"><img src="../2011/fred11-3600x2400.jpg" style="border:none"/></a>
+<div class="imgLink">
+<a href="../2011/fred11-3600x2400.jpg"><img src="../2011/img/fred11-900x600.jpg" style="border:none"/></a>
 </div>
-<div class="topTitle" width="80%" style="margin-top:0.5em; margin-bottom:0.5em">
-<a href="../2012/fred12-3600x2400.jpg"><img src="../2012/fred12-3600x2400.jpg" style="border:none"/></a>
+<div class="imgLink">
+<a href="../2012/fred12-3600x2400.jpg"><img src="../2012/img/fred12-900x600.jpg" style="border:none"/></a>
 </div>
-<div class="topTitle" width="80%" style="margin-top:0.5em; margin-bottom:0.5em">
-<a href="../2013/fred13-3600x2400.jpg"><img src="../2013/fred13-3600x2400.jpg" style="border:none"/></a>
+<div class="imgLink">
+<a href="../2013/fred13-3600x2400.jpg"><img src="../2013/img/fred13-900x600.jpg" style="border:none"/></a>
 </div>
-<div class="topTitle" width="80%" style="margin-top:0.5em; margin-bottom:0.5em">
-<a href="../2014/fred14-3600x2400.jpg"><img src="../2014/fred14-3600x2400.jpg" style="border:none"/></a>
+<div class="imgLink">
+<a href="../2014/fred14-3600x2400.jpg"><img src="../2014/img/fred14-900x600.jpg" style="border:none"/></a>
 </div>
-<div class="topTitle" width="80%" style="margin-top:0.5em; margin-bottom:0.5em">
-<a href="../2015/fred15-3600x2400.jpg"><img src="../2015/fred15-3600x2400.jpg" style="border:none"/></a>
+<div class="imgLink">
+<a href="../2015/fred15-3600x2400.jpg"><img src="../2015/img/fred15-900x600.jpg" style="border:none"/></a>
 </div>
-<div class="topTitle" width="80%" style="margin-top:0.5em; margin-bottom:0.5em">
-<a href="../2016/fred16-3600x2400.jpg"><img src="../2016/fred16-3600x2400.jpg" style="border:none"/></a>
+<div class="imgLink">
+<a href="../2016/fred16-3600x2400.jpg"><img src="../2016/img/fred16-900x600.jpg" style="border:none"/></a>
 </div>
-<div class="topTitle" width="80%" style="margin-top:0.5em; margin-bottom:0.5em">
-<a href="../2017/fred17-3600x2400.jpg"><img src="../2017/fred17-3600x2400.jpg" style="border:none"/></a>
+<div class="imgLink">
+<a href="../2017/fred17-3600x2400.jpg"><img src="../2017/img/fred17-900x600.jpg" style="border:none"/></a>
 </div>
-<div class="topTitle" width="80%" style="margin-top:0.5em; margin-bottom:0.5em">
-<a href="../2018/fred18-3600x2400.jpg"><img src="../2018/fred18-3600x2400.jpg" style="border:none"/></a>
+<div class="imgLink">
+<a href="../2018/fred18-3600x2400.jpg"><img src="../2018/img/fred18-900x600.jpg" style="border:none"/></a>
 </div>
-<div class="topTitle" width="80%" style="margin-top:0.5em; margin-bottom:0.5em">
-<a href="../2019/fred19-3600x2400.jpg"><img src="../2019/fred19-3600x2400.jpg" style="border:none"/></a>
+<div class="imgLink">
+<a href="../2019/fred19-3600x2400.jpg"><img src="../2019/img/fred19-900x600.jpg" style="border:none"/></a>
 </div>
-<div class="topTitle" width="80%" style="margin-top:0.5em; margin-bottom:0.5em">
-<a href="../2020/fred20-3600x2400.jpg"><img src="../2020/fred20-3600x2400.jpg" style="border:none"/></a>
+<div class="imgLink">
+<a href="../2020/fred20-3600x2400.jpg"><img src="../2020/img/fred20-900x600.jpg" style="border:none"/></a>
 </div>
-<div class="topTitle" width="80%" style="margin-top:0.5em; margin-bottom:0.5em">
-<a href="../2021/fred21-3600x2400.jpg"><img src="../2021/fred21-3600x2400.jpg" style="border:none"/></a>
+<div class="imgLink">
+<a href="../2021/fred21-3600x2400.jpg"><img src="../2021/img/fred21-900x600.jpg" style="border:none"/></a>
 </div>
-<div class="topTitle" width="80%" style="margin-top:0.5em; margin-bottom:0.5em">
-<a href="../2022/fred22-3600x2400.jpg"><img src="../2022/fred22-3600x2400.jpg" style="border:none"/></a>
+<div class="imgLink">
+<a href="../2022/fred22-3600x2400.jpg"><img src="../2022/img/fred22-900x600.jpg" style="border:none"/></a>
 </div>
-<div class="topTitle" width="80%" style="margin-top:0.5em; margin-bottom:0.5em">
-<a href="../2023/fred23-3600x2400.jpg"><img src="../2023/fred23-3600x2400.jpg" style="border:none"/></a>
+<div class="imgLink">
+<a href="../2023/fred23-3600x2400.jpg"><img src="../2023/img/fred23-900x600.jpg" style="border:none"/></a>
 </div>
 
 

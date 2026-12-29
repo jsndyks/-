@@ -24,26 +24,26 @@ Alma and Nell are four, Fred and Iko are now in double figures!
 
 #### &raquo; ALMA
 
-<div class="topTitle" width="80%" style="margin-top:0.5em; margin-bottom:0.5em">
-<a href="./alma16-3600x2400.jpg"><img src="alma16-3600x2400.jpg" style="border:none"/></a>
+<div class="imgLink">
+<a href="./alma16-3600x2400.jpg"><img src="./img/alma16-900x600.jpg" style="border:none"/></a>
 </div>
 
 #### &raquo; NELL
 
-<div class="topTitle" width="80%" style="margin-top:0.5em; margin-bottom:0.5em">
-<a href="./nell16-3600x2400.jpg"><img src="nell16-3600x2400.jpg" style="border:none"/></a>
+<div class="imgLink">
+<a href="./nell16-3600x2400.jpg"><img src="./img/nell16-900x600.jpg" style="border:none"/></a>
 </div>
 
 #### &raquo; IKO
 
-<div class="topTitle" width="80%" style="margin-top:0.5em; margin-bottom:0.5em">
-<a href="./iko16-3600x2400.jpg"><img src="iko16-3600x2400.jpg" style="border:none"/></a>
+<div class="imgLink">
+<a href="./iko16-3600x2400.jpg"><img src="./img/iko16-900x600.jpg" style="border:none"/></a>
 </div>
 
 #### &raquo; FRED
 
-<div class="topTitle" width="80%" style="margin-top:0.5em; margin-bottom:0.5em">
-<a href="./fred16-3600x2400.jpg"><img src="fred16-3600x2400.jpg" style="border:none"/></a>
+<div class="imgLink">
+<a href="./fred16-3600x2400.jpg"><img src="./img/fred16-900x600.jpg" style="border:none"/></a>
 </div>
 
 ### Pics of The Year
@@ -51,36 +51,36 @@ Alma and Nell are four, Fred and Iko are now in double figures!
 And each year we try to find some pictures that show what we have been up to during the good times: family adventures in some of our favourite places.<br/>Holidays, weekend walks, bike rides, trips to nice places and sometimes just messing around in the garden.<br/>
 I take hundreds, thousands of photos, and try to limit it to _ten_ that vary a little in terms of the people, times and places that are captured ...
 
-<div class="topTitle" width="80%" style="margin-top:0.5em; margin-bottom:0.5em">
-<a href="xmas2016.allFour.08.jpg"><img src="xmas2016.allFour.08.jpg" style="border:dashed #e0e0e0 1px"/></a>
+<div class="imgLink">
+<a href="xmas2016.allFour.08.jpg"><img src="./img/xmas2016.allFour.08.900x600.jpg" style="border:dashed #e0e0e0 1px"/></a>
 </div>
 
-<div class="topTitle" width="80%" style="margin-top:0.5em; margin-bottom:0.5em">
-<a href="xmas2016.allFour.01.jpg"><img src="xmas2016.allFour.01.jpg" style="border:dashed #e0e0e0 1px"/></a>
+<div class="imgLink">
+<a href="xmas2016.allFour.01.jpg"><img src="./img/xmas2016.allFour.01.900x600.jpg" style="border:dashed #e0e0e0 1px"/></a>
 </div>
 
-<div class="topTitle" width="80%" style="margin-top:0.5em; margin-bottom:0.5em">
-<a href="xmas2016.allFour.07.jpg"><img src="xmas2016.allFour.07.jpg" style="border:dashed #e0e0e0 1px"/></a>
+<div class="imgLink">
+<a href="xmas2016.allFour.07.jpg"><img src="./img/xmas2016.allFour.07.900x600.jpg" style="border:dashed #e0e0e0 1px"/></a>
 </div>
 
-<div class="topTitle" width="80%" style="margin-top:0.5em; margin-bottom:0.5em">
-<a href="xmas2016.allFour.02.jpg"><img src="xmas2016.allFour.02.jpg" style="border:dashed #e0e0e0 1px"/></a>
+<div class="imgLink">
+<a href="xmas2016.allFour.02.jpg"><img src="./img/xmas2016.allFour.02.900x600.jpg" style="border:dashed #e0e0e0 1px"/></a>
 </div>
 
-<div class="topTitle" width="80%" style="margin-top:0.5em; margin-bottom:0.5em">
-<a href="xmas2016.allFour.03.jpg"><img src="xmas2016.allFour.03.jpg" style="border:dashed #e0e0e0 1px"/></a>
+<div class="imgLink">
+<a href="xmas2016.allFour.03.jpg"><img src="./img/xmas2016.allFour.03.900x600.jpg" style="border:dashed #e0e0e0 1px"/></a>
 </div>
 
-<div class="topTitle" width="80%" style="margin-top:0.5em; margin-bottom:0.5em">
-<a href="xmas2016.allFour.04.jpg"><img src="xmas2016.allFour.04.jpg" style="border:dashed #e0e0e0 1px"/></a>
+<div class="imgLink">
+<a href="xmas2016.allFour.04.jpg"><img src="./img/xmas2016.allFour.04.900x600.jpg" style="border:dashed #e0e0e0 1px"/></a>
 </div>
 
-<div class="topTitle" width="80%" style="margin-top:0.5em; margin-bottom:0.5em">
-<a href="xmas2016.allFour.05.jpg"><img src="xmas2016.allFour.05.jpg" style="border:dashed #e0e0e0 1px"/></a>
+<div class="imgLink">
+<a href="xmas2016.allFour.05.jpg"><img src="./img/xmas2016.allFour.05.900x600.jpg" style="border:dashed #e0e0e0 1px"/></a>
 </div>
 
-<div class="topTitle" width="80%" style="margin-top:0.5em; margin-bottom:0.5em">
-<a href="xmas2016.allFour.06.jpg"><img src="xmas2016.allFour.06.jpg" style="border:dashed #e0e0e0 1px"/></a>
+<div class="imgLink">
+<a href="xmas2016.allFour.06.jpg"><img src="./img/xmas2016.allFour.06.900x600.jpg" style="border:dashed #e0e0e0 1px"/></a>
 </div>
 
 ---

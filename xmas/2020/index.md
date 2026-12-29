@@ -24,26 +24,26 @@ Alma and Nell are eight, Fred and Iko are 14.
 
 #### &raquo; ALMA
 
-<div class="topTitle" width="80%" style="margin-top:0.5em; margin-bottom:0.5em">
-<a href="./alma20-3600x2400.jpg"><img src="alma20-3600x2400.jpg" style="border:none"/></a>
+<div class="imgLink">
+<a href="./alma20-3600x2400.jpg"><img src="./img/alma20-900x600.jpg" style="border:none"/></a>
 </div>
 
 #### &raquo; NELL
 
-<div class="topTitle" width="80%" style="margin-top:0.5em; margin-bottom:0.5em">
-<a href="./nell20-3600x2400.jpg"><img src="nell20-3600x2400.jpg" style="border:none"/></a>
+<div class="imgLink">
+<a href="./nell20-3600x2400.jpg"><img src="./img/nell20-900x600.jpg" style="border:none"/></a>
 </div>
 
 #### &raquo; IKO
 
-<div class="topTitle" width="80%" style="margin-top:0.5em; margin-bottom:0.5em">
-<a href="./iko20-3600x2400.jpg"><img src="iko20-3600x2400.jpg" style="border:none"/></a>
+<div class="imgLink">
+<a href="./iko20-3600x2400.jpg"><img src="./img/iko20-900x600.jpg" style="border:none"/></a>
 </div>
 
 #### &raquo; FRED
 
-<div class="topTitle" width="80%" style="margin-top:0.5em; margin-bottom:0.5em">
-<a href="./fred20-3600x2400.jpg"><img src="fred20-3600x2400.jpg" style="border:none"/></a>
+<div class="imgLink">
+<a href="./fred20-3600x2400.jpg"><img src="./img/fred20-900x600.jpg" style="border:none"/></a>
 </div>
 
 ### Pics of The Year
@@ -51,44 +51,44 @@ Alma and Nell are eight, Fred and Iko are 14.
 And each year we try to find some pictures that show what we have been up to during the good times: family adventures in some of our favourite places.<br/>Holidays, weekend walks, bike rides, trips to nice places and sometimes just messing around in the garden.<br/>
 I take hundreds, thousands of photos, and try to limit it to _ten_ that vary a little in terms of the people, times and places  that are captured ...
 
-<div class="topTitle" width="80%" style="margin-top:0.5em; margin-bottom:0.5em">
-<a href="xmas2020.alma.jpg"><img src="xmas2020.alma.jpg" style="border:dashed #e0e0e0 1px"/></a>
+<div class="imgLink">
+<a href="xmas2020.alma.jpg"><img src="./img/xmas2020.alma.900x600.jpg" style="border:dashed #e0e0e0 1px"/></a>
 </div>
 
-<div class="topTitle" width="80%" style="margin-top:0.5em; margin-bottom:0.5em">
-<a href="xmas2020.iko.jpg"><img src="xmas2020.iko.jpg" style="border:dashed #e0e0e0 1px"/></a>
+<div class="imgLink">
+<a href="xmas2020.iko.jpg"><img src="./img/xmas2020.iko.900x600.jpg" style="border:dashed #e0e0e0 1px"/></a>
 </div>
 
-<div class="topTitle" width="80%" style="margin-top:0.5em; margin-bottom:0.5em">
-<a href="xmas2020.fred.jpg"><img src="xmas2020.fred.jpg" style="border:dashed #e0e0e0 1px"/></a>
+<div class="imgLink">
+<a href="xmas2020.fred.jpg"><img src="./img/xmas2020.fred.900x600.jpg" style="border:dashed #e0e0e0 1px"/></a>
 </div>
 
-<div class="topTitle" width="80%" style="margin-top:0.5em; margin-bottom:0.5em">
-<a href="xmas2020.nell.jpg"><img src="xmas2020.nell.jpg" style="border:dashed #e0e0e0 1px"/></a>
+<div class="imgLink">
+<a href="xmas2020.nell.jpg"><img src="./img/xmas2020.nell.900x600.jpg" style="border:dashed #e0e0e0 1px"/></a>
 </div>
 
-<div class="topTitle" width="80%" style="margin-top:0.5em; margin-bottom:0.5em">
-<a href="xmas2020.family.jpg"><img src="xmas2020.family.jpg" style="border:dashed #e0e0e0 1px"/></a>
+<div class="imgLink">
+<a href="xmas2020.family.jpg"><img src="./img/xmas2020.family.900x600.jpg" style="border:dashed #e0e0e0 1px"/></a>
 </div>
 
-<div class="topTitle" width="80%" style="margin-top:0.5em; margin-bottom:0.5em">
-<a href="xmas2020.boysBikes.jpg"><img src="xmas2020.boysBikes.jpg" style="border:dashed #e0e0e0 1px"/></a>
+<div class="imgLink">
+<a href="xmas2020.boysBikes.jpg"><img src="./img/xmas2020.boysBikes.900x600.jpg" style="border:dashed #e0e0e0 1px"/></a>
 </div>
 
-<div class="topTitle" width="80%" style="margin-top:0.5em; margin-bottom:0.5em">
-<a href="xmas2020.boysPaddle.jpg"><img src="xmas2020.boysPaddle.jpg" style="border:dashed #e0e0e0 1px"/></a>
+<div class="imgLink">
+<a href="xmas2020.boysPaddle.jpg"><img src="./img/xmas2020.boysPaddle.900x600.jpg" style="border:dashed #e0e0e0 1px"/></a>
 </div>
 
-<div class="topTitle" width="80%" style="margin-top:0.5em; margin-bottom:0.5em">
-<a href="xmas2020.girlsBikes.jpg"><img src="xmas2020.girlsBikes.jpg" style="border:dashed #e0e0e0 1px"/></a>
+<div class="imgLink">
+<a href="xmas2020.girlsBikes.jpg"><img src="./img/xmas2020.girlsBikes.900x600.jpg" style="border:dashed #e0e0e0 1px"/></a>
 </div>
 
-<div class="topTitle" width="80%" style="margin-top:0.5em; margin-bottom:0.5em">
-<a href="xmas2020.rockers.jpg"><img src="xmas2020.rockers.jpg" style="border:dashed #e0e0e0 1px"/></a>
+<div class="imgLink">
+<a href="xmas2020.rockers.jpg"><img src="./img/xmas2020.rockers.900x600.jpg" style="border:dashed #e0e0e0 1px"/></a>
 </div>
 
-<div class="topTitle" width="80%" style="margin-top:0.5em; margin-bottom:0.5em">
-<a href="xmas2020.FINA.jpg"><img src="xmas2020.FINA.jpg" style="border:dashed #e0e0e0 1px"/></a>
+<div class="imgLink">
+<a href="xmas2020.FINA.jpg"><img src="./img/xmas2020.FINA.900x600.jpg" style="border:dashed #e0e0e0 1px"/></a>
 </div>
 
 ---
@@ -97,12 +97,12 @@ I take hundreds, thousands of photos, and try to limit it to _ten_ that vary a l
 
 Well, we spent a fair amount of time at home, but were lucky to have so much quiet countryside to explore and enjoy, and got busy &amp; creative ... 
 
-<div class="topTitle" width="80%" style="margin-top:0.5em; margin-bottom:0.5em">
-<a href="xmas2020.lockDown.288.jpg"><img src="xmas2020.lockDown.288.jpg" style="border:dashed #e0e0e0 1px"/></a>
+<div class="imgLink">
+<a href="xmas2020.lockDown.288.jpg"><img src="./img/xmas2020.lockDown.288.600x900.jpg" style="border:dashed #e0e0e0 1px"/></a>
 </div>
 
-<div class="topTitle" width="80%" style="margin-top:0.5em; margin-bottom:0.5em">
-<a href="xmas2020.cards.v3.jpg"><img src="xmas2020.cards.v3.jpg" style="border:dashed #e0e0e0 1px"/></a>
+<div class="imgLink">
+<a href="xmas2020.cards.v3.jpg"><img src="./img/xmas2020.cards.v3.600x900.jpg" style="border:dashed #e0e0e0 1px"/></a>
 </div>
 
 

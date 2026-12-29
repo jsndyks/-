@@ -24,26 +24,26 @@ Alma and Nell are a year old, Fred and Iko are seven!
 
 #### &raquo; ALMA
 
-<div class="topTitle" width="80%" style="margin-top:0.5em; margin-bottom:0.5em">
-<a href="./alma13-3600x2400.jpg"><img src="alma13-3600x2400.jpg" style="border:none"/></a>
+<div class="imgLink">
+<a href="./alma13-3600x2400.jpg"><img src="./img/alma13-900x600.jpg" style="border:none"/></a>
 </div>
 
 #### &raquo; NELL
 
-<div class="topTitle" width="80%" style="margin-top:0.5em; margin-bottom:0.5em">
-<a href="./nell13-3600x2400.jpg"><img src="nell13-3600x2400.jpg" style="border:none"/></a>
+<div class="imgLink">
+<a href="./nell13-3600x2400.jpg"><img src="./img/nell13-900x600.jpg" style="border:none"/></a>
 </div>
 
 #### &raquo; IKO
 
-<div class="topTitle" width="80%" style="margin-top:0.5em; margin-bottom:0.5em">
-<a href="./iko13-3600x2400.jpg"><img src="iko13-3600x2400.jpg" style="border:none"/></a>
+<div class="imgLink">
+<a href="./iko13-3600x2400.jpg"><img src="./img/iko13-900x600.jpg" style="border:none"/></a>
 </div>
 
 #### &raquo; FRED
 
-<div class="topTitle" width="80%" style="margin-top:0.5em; margin-bottom:0.5em">
-<a href="./fred13-3600x2400.jpg"><img src="fred13-3600x2400.jpg" style="border:none"/></a>
+<div class="imgLink">
+<a href="./fred13-3600x2400.jpg"><img src="./img/fred13-900x600.jpg" style="border:none"/></a>
 </div>
 
 ### Pics of The Year
@@ -51,20 +51,20 @@ Alma and Nell are a year old, Fred and Iko are seven!
 And each year we try to find some pictures that show what we have been up to during the good times: family adventures in some of our favourite places.<br/>Holidays, weekend walks, bike rides, trips to nice places and sometimes just messing around in the garden.<br/>
 I take hundreds, thousands of photos, and try to find _a few_ that vary a little in terms of the people, times and places that are captured ...
 
-<div class="topTitle" width="80%" style="margin-top:0.5em; margin-bottom:0.5em">
-<a href="xmas2013-iko-6x4.jpg"><img src="xmas2013-iko-6x4.jpg" style="border:dashed #e0e0e0 1px"/></a>
+<div class="imgLink">
+<a href="xmas2013-iko-6x4.jpg"><img src="./img/xmas2013-iko-6x4.900x600.jpg" style="border:dashed #e0e0e0 1px"/></a>
 </div>
 
-<div class="topTitle" width="80%" style="margin-top:0.5em; margin-bottom:0.5em">
-<a href="xmas2013-fred-6x4.jpg"><img src="xmas2013-fred-6x4.jpg" style="border:dashed #e0e0e0 1px"/></a>
+<div class="imgLink">
+<a href="xmas2013-fred-6x4.jpg"><img src="./img/xmas2013-fred-6x4.900x600.jpg" style="border:dashed #e0e0e0 1px"/></a>
 </div>
 
-<div class="topTitle" width="80%" style="margin-top:0.5em; margin-bottom:0.5em">
-<a href="xmas2013-alma-6x4.jpg"><img src="xmas2013-alma-6x4.jpg" style="border:dashed #e0e0e0 1px"/></a>
+<div class="imgLink">
+<a href="xmas2013-alma-6x4.jpg"><img src="./img/xmas2013-alma-6x4.900x600.jpg" style="border:dashed #e0e0e0 1px"/></a>
 </div>
 
-<div class="topTitle" width="80%" style="margin-top:0.5em; margin-bottom:0.5em">
-<a href="xmas2013-nell-6x4.jpg"><img src="xmas2013-nell-6x4.jpg" style="border:dashed #e0e0e0 1px"/></a>
+<div class="imgLink">
+<a href="xmas2013-nell-6x4.jpg"><img src="./img/xmas2013-nell-6x4.900x600.jpg" style="border:dashed #e0e0e0 1px"/></a>
 </div>
 
 

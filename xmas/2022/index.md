@@ -24,26 +24,26 @@ Alma and Nell are now into double figures, Fred and Brook are 16 and starting A-
 
 #### &raquo; ALMA
 
-<div class="topTitle" width="80%" style="margin-top:0.5em; margin-bottom:0.5em">
-<a href="./alma22-3600x2400.jpg"><img src="alma22-3600x2400.jpg" style="border:none"/></a>
+<div class="imgLink">
+<a href="./alma22-3600x2400.jpg"><img src="./img/alma22-900x600.jpg" style="border:none"/></a>
 </div>
 
 #### &raquo; NELL
 
-<div class="topTitle" width="80%" style="margin-top:0.5em; margin-bottom:0.5em">
-<a href="./nell22-3600x2400.jpg"><img src="nell22-3600x2400.jpg" style="border:none"/></a>
+<div class="imgLink">
+<a href="./nell22-3600x2400.jpg"><img src="./img/nell22-900x600.jpg" style="border:none"/></a>
 </div>
 
 #### &raquo; BROOK
 
-<div class="topTitle" width="80%" style="margin-top:0.5em; margin-bottom:0.5em">
-<a href="./brook22-3600x2400.jpg"><img src="brook22-3600x2400.jpg" style="border:none"/></a>
+<div class="imgLink">
+<a href="./brook22-3600x2400.jpg"><img src="./img/brook22-900x600.jpg" style="border:none"/></a>
 </div>
 
 #### &raquo; FRED
 
-<div class="topTitle" width="80%" style="margin-top:0.5em; margin-bottom:0.5em">
-<a href="./fred22-3600x2400.jpg"><img src="fred22-3600x2400.jpg" style="border:none"/></a>
+<div class="imgLink">
+<a href="./fred22-3600x2400.jpg"><img src="./img/fred22-900x600.jpg" style="border:none"/></a>
 </div>
 
 ### Pics of The Year
@@ -51,44 +51,44 @@ Alma and Nell are now into double figures, Fred and Brook are 16 and starting A-
 And each year we try to find some pictures that show what we have been up to during the good times: family adventures in some of our favourite places.<br/>Holidays, weekend walks, bike rides, trips to nice places and sometimes just messing around in the garden.<br/>
 I take hundreds, thousands of photos, and try to limit it to _ten_ that vary a little in terms of the people, times and places  that are captured ...
 
-<div class="topTitle" width="80%" style="margin-top:0.5em; margin-bottom:0.5em">
-<a href="xmas2022.allFour.alma.jpg"><img src="xmas2022.allFour.alma.jpg" style="border:dashed #e0e0e0 1px"/></a>
+<div class="imgLink">
+<a href="xmas2022.allFour.alma.jpg"><img src="./img/xmas2022.allFour.alma.900x600.jpg" style="border:dashed #e0e0e0 1px"/></a>
 </div>
 
-<div class="topTitle" width="80%" style="margin-top:0.5em; margin-bottom:0.5em">
-<a href="xmas2022.allFour.brook.jpg"><img src="xmas2022.allFour.brook.jpg" style="border:dashed #e0e0e0 1px"/></a>
+<div class="imgLink">
+<a href="xmas2022.allFour.brook.jpg"><img src="./img/xmas2022.allFour.brook.900x600.jpg" style="border:dashed #e0e0e0 1px"/></a>
 </div>
 
-<div class="topTitle" width="80%" style="margin-top:0.5em; margin-bottom:0.5em">
-<a href="xmas2022.allFour.fred.jpg"><img src="xmas2022.allFour.fred.jpg" style="border:dashed #e0e0e0 1px"/></a>
+<div class="imgLink">
+<a href="xmas2022.allFour.fred.jpg"><img src="./img/xmas2022.allFour.fred.900x600.jpg" style="border:dashed #e0e0e0 1px"/></a>
 </div>
 
-<div class="topTitle" width="80%" style="margin-top:0.5em; margin-bottom:0.5em">
-<a href="xmas2022.allFour.nell.jpg"><img src="xmas2022.allFour.nell.jpg" style="border:dashed #e0e0e0 1px"/></a>
+<div class="imgLink">
+<a href="xmas2022.allFour.nell.jpg"><img src="./img/xmas2022.allFour.nell.900x600.jpg" style="border:dashed #e0e0e0 1px"/></a>
 </div>
 
-<div class="topTitle" width="80%" style="margin-top:0.5em; margin-bottom:0.5em">
-<a href="xmas2022.allFour.borthygest.jpg"><img src="xmas2022.allFour.borthygest.jpg" style="border:dashed #e0e0e0 1px"/></a>
+<div class="imgLink">
+<a href="xmas2022.allFour.borthygest.jpg"><img src="./img/xmas2022.allFour.borthygest.900x600.jpg" style="border:dashed #e0e0e0 1px"/></a>
 </div>
 
-<div class="topTitle" width="80%" style="margin-top:0.5em; margin-bottom:0.5em">
-<a href="xmas2022.allFour.cricket.jpg"><img src="xmas2022.allFour.cricket.jpg" style="border:dashed #e0e0e0 1px"/></a>
+<div class="imgLink">
+<a href="xmas2022.allFour.cricket.jpg"><img src="./img/xmas2022.allFour.cricket.900x600.jpg" style="border:dashed #e0e0e0 1px"/></a>
 </div>
 
-<div class="topTitle" width="80%" style="margin-top:0.5em; margin-bottom:0.5em">
-<a href="xmas2022.allFour.fredAndBrook.jpg"><img src="xmas2022.allFour.fredAndBrook.jpg" style="border:dashed #e0e0e0 1px"/></a>
+<div class="imgLink">
+<a href="xmas2022.allFour.fredAndBrook.jpg"><img src="./img/xmas2022.allFour.fredAndBrook.900x600.jpg" style="border:dashed #e0e0e0 1px"/></a>
 </div>
 
-<div class="topTitle" width="80%" style="margin-top:0.5em; margin-bottom:0.5em">
-<a href="xmas2022.allFour.birmingham.jpg"><img src="xmas2022.allFour.birmingham.jpg" style="border:dashed #e0e0e0 1px"/></a>
+<div class="imgLink">
+<a href="xmas2022.allFour.birmingham.jpg"><img src="./img/xmas2022.allFour.birmingham.900x600.jpg" style="border:dashed #e0e0e0 1px"/></a>
 </div>
 
-<div class="topTitle" width="80%" style="margin-top:0.5em; margin-bottom:0.5em">
-<a href="xmas2022.allFour.kayaks.jpg"><img src="xmas2022.allFour.kayaks.jpg" style="border:dashed #e0e0e0 1px"/></a>
+<div class="imgLink">
+<a href="xmas2022.allFour.kayaks.jpg"><img src="./img/xmas2022.allFour.kayaks.900x600.jpg" style="border:dashed #e0e0e0 1px"/></a>
 </div>
 
-<div class="topTitle" width="80%" style="margin-top:0.5em; margin-bottom:0.5em">
-<a href="xmas2022.allFour.nornour.jpg"><img src="xmas2022.allFour.nornour.jpg" style="border:dashed #e0e0e0 1px"/></a>
+<div class="imgLink">
+<a href="xmas2022.allFour.nornour.jpg"><img src="./img/xmas2022.allFour.nornour.900x600.jpg" style="border:dashed #e0e0e0 1px"/></a>
 </div>
 
 ### Cards
@@ -96,8 +96,8 @@ I take hundreds, thousands of photos, and try to limit it to _ten_ that vary a l
 Some time in early September the girls get asked to make charity _Christmas Cards_ at school!<br/>
 Here goes!
 
-<div class="topTitle" width="80%" style="margin-top:0.5em; margin-bottom:0.5em">
-<a href="xmas2022.card.jpg"><img src="xmas2022.card.jpg" style="border:dashed #e0e0e0 1px"/></a>
+<div class="imgLink">
+<a href="xmas2022.card.jpg"><img src="./img/xmas2022.card.600x900.jpg" style="border:dashed #e0e0e0 1px"/></a>
 </div>
 
 ---

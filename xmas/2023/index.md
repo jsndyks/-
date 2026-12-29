@@ -25,26 +25,26 @@ They all seem to be into it still.
 
 #### &raquo; ALMA
 
-<div class="topTitle" width="80%" style="margin-top:0.5em; margin-bottom:0.5em">
-<a href="./alma23-3600x2400.jpg"><img src="alma23-3600x2400.jpg" style="border:none"/></a>
+<div class="imgLink">
+<a href="./alma23-3600x2400.jpg"><img src="./img/alma23-900x600.jpg" style="border:none"/></a>
 </div>
 
 #### &raquo; NELL
 
-<div class="topTitle" width="80%" style="margin-top:0.5em; margin-bottom:0.5em">
-<a href="./nell23-3600x2400.jpg"><img src="nell23-3600x2400.jpg" style="border:none"/></a>
+<div class="imgLink">
+<a href="./nell23-3600x2400.jpg"><img src="./img/nell23-900x600.jpg" style="border:none"/></a>
 </div>
 
 #### &raquo; BROOK
 
-<div class="topTitle" width="80%" style="margin-top:0.5em; margin-bottom:0.5em">
-<a href="./brook23-3600x2400.jpg"><img src="brook23-3600x2400.jpg" style="border:none"/></a>
+<div class="imgLink">
+<a href="./brook23-3600x2400.jpg"><img src="./img/brook23-900x600.jpg" style="border:none"/></a>
 </div>
 
 #### &raquo; FRED
 
-<div class="topTitle" width="80%" style="margin-top:0.5em; margin-bottom:0.5em">
-<a href="./fred23-3600x2400.jpg"><img src="fred23-3600x2400.jpg" style="border:none"/></a>
+<div class="imgLink">
+<a href="./fred23-3600x2400.jpg"><img src="./img/fred23-900x600.jpg" style="border:none"/></a>
 </div>
 
 ### Pics of The Year
@@ -52,44 +52,44 @@ They all seem to be into it still.
 And each year we try to find some pictures that show what we have been up to during the good times: family adventures in some of our favourite places.<br/>Holidays, weekend walks, bike rides, trips to nice places and sometimes just messing around in the garden.<br/>
 I take hundreds, thousands of photos, and try to limit it to _ten_ that vary a little in terms of the people, times and places  that are captured ...
 
-<div class="topTitle" width="80%" style="margin-top:0.5em; margin-bottom:0.5em">
-<a href="xmas2023.alma.jpg"><img src="xmas2023.alma.jpg" style="border:dashed #e0e0e0 1px"/></a>
+<div class="imgLink">
+<a href="xmas2023.alma.jpg"><img src="./img/xmas2023.alma.900x600.jpg" style="border:dashed #e0e0e0 1px"/></a>
 </div>
 
-<div class="topTitle" width="80%" style="margin-top:0.5em; margin-bottom:0.5em">
-<a href="xmas2023.nell.jpg"><img src="xmas2023.nell.jpg" style="border:dashed #e0e0e0 1px"/></a>
+<div class="imgLink">
+<a href="xmas2023.nell.jpg"><img src="./img/xmas2023.nell.900x600.jpg" style="border:dashed #e0e0e0 1px"/></a>
 </div>
 
-<div class="topTitle" width="80%" style="margin-top:0.5em; margin-bottom:0.5em">
-<a href="xmas2023.fred.jpg"><img src="xmas2023.fred.jpg" style="border:dashed #e0e0e0 1px"/></a>
+<div class="imgLink">
+<a href="xmas2023.fred.jpg"><img src="./img/xmas2023.fred.900x600.jpg" style="border:dashed #e0e0e0 1px"/></a>
 </div>
 
-<div class="topTitle" width="80%" style="margin-top:0.5em; margin-bottom:0.5em">
-<a href="xmas2023.brook.jpg"><img src="xmas2023.brook.jpg" style="border:dashed #e0e0e0 1px"/></a>
+<div class="imgLink">
+<a href="xmas2023.brook.jpg"><img src="./img/xmas2023.brook.900x600.jpg" style="border:dashed #e0e0e0 1px"/></a>
 </div>
 
-<div class="topTitle" width="80%" style="margin-top:0.5em; margin-bottom:0.5em">
-<a href="xmas2023.nellAlma.jpg"><img src="xmas2023.nellAlma.jpg" style="border:dashed #e0e0e0 1px"/></a>
+<div class="imgLink">
+<a href="xmas2023.nellAlma.jpg"><img src="./img/xmas2023.nellAlma.900x600.jpg" style="border:dashed #e0e0e0 1px"/></a>
 </div>
 
-<div class="topTitle" width="80%" style="margin-top:0.5em; margin-bottom:0.5em">
-<a href="xmas2023.familyOxford.jpg"><img src="xmas2023.familyOxford.jpg" style="border:dashed #e0e0e0 1px"/></a>
+<div class="imgLink">
+<a href="xmas2023.familyOxford.jpg"><img src="./img/xmas2023.familyOxford.900x600.jpg" style="border:dashed #e0e0e0 1px"/></a>
 </div>
 
-<div class="topTitle" width="80%" style="margin-top:0.5em; margin-bottom:0.5em">
-<a href="xmas2023.familyPolruan.jpg"><img src="xmas2023.familyPolruan.jpg" style="border:dashed #e0e0e0 1px"/></a>
+<div class="imgLink">
+<a href="xmas2023.familyPolruan.jpg"><img src="./img/xmas2023.familyPolruan.900x600.jpg" style="border:dashed #e0e0e0 1px"/></a>
 </div>
 
-<div class="topTitle" width="80%" style="margin-top:0.5em; margin-bottom:0.5em">
-<a href="xmas2023.familyTrenoweth.jpg"><img src="xmas2023.familyTrenoweth.jpg" style="border:dashed #e0e0e0 1px"/></a>
+<div class="imgLink">
+<a href="xmas2023.familyTrenoweth.jpg"><img src="./img/xmas2023.familyTrenoweth.900x600.jpg" style="border:dashed #e0e0e0 1px"/></a>
 </div>
 
-<div class="topTitle" width="80%" style="margin-top:0.5em; margin-bottom:0.5em">
-<a href="xmas2023.familyStAgnes.jpg"><img src="xmas2023.familyStAgnes.jpg" style="border:dashed #e0e0e0 1px"/></a>
+<div class="imgLink">
+<a href="xmas2023.familyStAgnes.jpg"><img src="./img/xmas2023.familyStAgnes.900x600.jpg" style="border:dashed #e0e0e0 1px"/></a>
 </div>
 
-<div class="topTitle" width="80%" style="margin-top:0.5em; margin-bottom:0.5em">
-<a href="xmas2023.familyRoaches.jpg"><img src="xmas2023.familyRoaches.jpg" style="border:dashed #e0e0e0 1px"/></a>
+<div class="imgLink">
+<a href="xmas2023.familyRoaches.jpg"><img src="./img/xmas2023.familyRoaches.900x600.jpg" style="border:dashed #e0e0e0 1px"/></a>
 </div>
 
 ### Cards
@@ -97,8 +97,8 @@ I take hundreds, thousands of photos, and try to limit it to _ten_ that vary a l
 Some time soon after the Summer Holidays the girls get asked to make charity _Christmas Cards_ at school!<br/>
 Here goes!
 
-<div class="topTitle" width="80%" style="margin-top:0.5em; margin-bottom:0.5em">
-<a href="xmas2023.card.jpg"><img src="xmas2023.card.jpg" style="border:dashed #e0e0e0 1px"/></a>
+<div class="imgLink">
+<a href="xmas2023.card.jpg"><img src="./img/xmas2023.card.600x900.jpg" style="border:dashed #e0e0e0 1px"/></a>
 </div>
 
 ---
