@@ -11,7 +11,7 @@
   <br/>[alma](./alma) &nbsp;&nbsp;&laquo;&nbsp;&nbsp; [brook](./brook) &nbsp;&nbsp;&laquo;&nbsp;&nbsp; [fred](./fred) &nbsp;&nbsp;&laquo;&nbsp;&nbsp; [nell](./nell)  &nbsp;&nbsp;&laquo;&nbsp;&nbsp;
   </div>
 
-## xmas 2026
+## xmas / annual photos
 
 Annual photo archive.<br/>
 See above.
