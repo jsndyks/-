@@ -108,7 +108,7 @@ Some of the many many pics of the nice things we did this year:<br/>
 </div>
 
 <div class="imgLink">
-<a href="./260721-1216'35 iPhone-12pro [7607].ex-261228-1725.3600x2400.jpg"><img src="./img/260721-1216'35 iPhone-12pro [7607].ex-261228-1725.900x600.jpg"/></a>
+<a href="./260721-1254'45 iPhone-12pro [7624].ex-261231-1811.3600x2400.jpg"><img src="./img/260721-1254'45 iPhone-12pro [7624].ex-261231-1811.900x600.jpg"/></a>
 </div>
 
 <div class="imgLink">
@@ -132,7 +132,7 @@ Some of the many many pics of the nice things we did this year:<br/>
 </div>
 
 <div class="imgLink">
-<a href="./260725-1347'07 iPhone-12pro [8195].ex-261228-1725.3600x2400.jpg"><img src="./img/260725-1347'07 iPhone-12pro [8195].ex-261228-1725.900x600.jpg"/></a>
+<a href="./260725-1347'07 iPhone-12pro [8195].ex-261231-1811.3600x2400.jpg"><img src="./img/260725-1347'07 iPhone-12pro [8195].ex-261231-1811.900x600.jpg"/></a>
 </div>
 
 <div class="imgLink">
