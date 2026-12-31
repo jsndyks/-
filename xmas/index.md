@@ -1,11 +1,11 @@
-<head><title> xmas 2026 </title>
+<head><title id="titleText"> jsndyks : xmas 2026 </title>
   <script src="https://jsndyks.github.io/web/js/lightbox.js?v=12" defer></script>
   <link rel="stylesheet" href="https://jsndyks.github.io/web/css/lightbox.css">
   <link rel="stylesheet" type="text/css" href="https://jsndyks.github.io/web/css/pages.css"/>
   <link rel="stylesheet" type="text/css" href="https://jsndyks.github.io/web/css/xmas.css"/>
   <script>
     document.addEventListener("DOMContentLoaded", () => {
-      document.title = "jsndyks : xmas / annual pics";
+      document.title = document.getElementById("titleText").textContent.trim();
     });
   </script>
 </head>
