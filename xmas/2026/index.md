@@ -3,6 +3,11 @@
   <link rel="stylesheet" href="https://jsndyks.github.io/web/css/lightbox.css">
   <link rel="stylesheet" type="text/css" href="https://jsndyks.github.io/web/css/pages.css"/>
   <link rel="stylesheet" type="text/css" href="https://jsndyks.github.io/web/css/xmas.css"/>
+  <script>
+    document.addEventListener("DOMContentLoaded", () => {
+      document.title = "jsndyks : xmas 2026";
+    });
+  </script>
 </head>
 
 <div class="oneCol" markdown="1">
