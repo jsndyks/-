@@ -1,0 +1,81 @@
+2026-12-31 14:48:25.210 swift-frontend[56086:3895317] FBBA: creating VNFaceBBoxAligner from VNFaceDetectorRevision2: VNFaceDetectorRevision2
+Found 64 yearly grids across alma, nell, brook, fred.
+alma 2013: 12/12 eye pairs [detected-white-gutters]
+alma 2014: 12/12 eye pairs [detected-white-gutters]
+alma 2015: 12/12 eye pairs [detected-white-gutters]
+alma 2016: 12/12 eye pairs [detected-white-gutters]
+alma 2017: 12/12 eye pairs [detected-white-gutters]
+alma 2018: 12/12 eye pairs [detected-white-gutters]
+alma 2019: 12/12 eye pairs [detected-white-gutters]
+UNALIGNED alma 06/2020 (no-usable-eye-pair)
+alma 2020: 11/12 eye pairs [detected-white-gutters]
+alma 2021: 12/12 eye pairs [detected-white-gutters]
+alma 2022: 12/12 eye pairs [detected-white-gutters]
+alma 2023: 12/12 eye pairs [detected-white-gutters]
+alma 2024: 12/12 eye pairs [detected-white-gutters]
+alma 2025: 12/12 eye pairs [detected-white-gutters]
+alma 2026: 12/12 eye pairs [detected-white-gutters]
+nell 2013: 12/12 eye pairs [detected-white-gutters]
+nell 2014: 12/12 eye pairs [detected-white-gutters]
+nell 2015: 12/12 eye pairs [detected-white-gutters]
+nell 2016: 12/12 eye pairs [detected-white-gutters]
+nell 2017: 12/12 eye pairs [detected-white-gutters]
+nell 2018: 12/12 eye pairs [detected-white-gutters]
+nell 2019: 12/12 eye pairs [detected-white-gutters]
+UNALIGNED nell 06/2020 (no-usable-eye-pair)
+nell 2020: 11/12 eye pairs [detected-white-gutters]
+nell 2021: 12/12 eye pairs [detected-white-gutters]
+nell 2022: 12/12 eye pairs [detected-white-gutters]
+nell 2023: 12/12 eye pairs [detected-white-gutters]
+nell 2024: 12/12 eye pairs [detected-white-gutters]
+nell 2025: 12/12 eye pairs [detected-white-gutters]
+nell 2026: 12/12 eye pairs [detected-white-gutters]
+UNALIGNED brook 01/2006 (no-usable-eye-pair)
+UNALIGNED brook 02/2006 (no-usable-eye-pair)
+brook 2006: 10/12 eye pairs [detected-white-gutters]
+brook 2007: 12/12 eye pairs [detected-white-gutters]
+brook 2008: 12/12 eye pairs [detected-white-gutters]
+brook 2009: 12/12 eye pairs [detected-white-gutters]
+brook 2010: 12/12 eye pairs [detected-white-gutters]
+brook 2011: 12/12 eye pairs [detected-white-gutters]
+brook 2012: 12/12 eye pairs [detected-white-gutters]
+brook 2013: 12/12 eye pairs [detected-white-gutters]
+brook 2014: 12/12 eye pairs [detected-white-gutters]
+brook 2015: 12/12 eye pairs [detected-white-gutters]
+brook 2016: 12/12 eye pairs [detected-white-gutters]
+brook 2017: 12/12 eye pairs [detected-white-gutters]
+brook 2018: 12/12 eye pairs [detected-white-gutters]
+brook 2019: 12/12 eye pairs [detected-white-gutters]
+UNALIGNED brook 06/2020 (no-usable-eye-pair)
+brook 2020: 11/12 eye pairs [detected-white-gutters]
+brook 2021: 12/12 eye pairs [detected-white-gutters]
+brook 2022: 12/12 eye pairs [detected-white-gutters]
+brook 2023: 12/12 eye pairs [detected-white-gutters]
+UNALIGNED fred 01/2006 (no-usable-eye-pair)
+UNALIGNED fred 02/2006 (no-usable-eye-pair)
+fred 2006: 10/12 eye pairs [detected-white-gutters]
+fred 2007: 12/12 eye pairs [detected-white-gutters]
+fred 2008: 12/12 eye pairs [detected-white-gutters]
+fred 2009: 12/12 eye pairs [detected-white-gutters]
+fred 2010: 12/12 eye pairs [detected-white-gutters]
+fred 2011: 12/12 eye pairs [detected-white-gutters]
+fred 2012: 12/12 eye pairs [detected-white-gutters]
+fred 2013: 12/12 eye pairs [detected-white-gutters]
+fred 2014: 12/12 eye pairs [detected-white-gutters]
+fred 2015: 12/12 eye pairs [detected-white-gutters]
+fred 2016: 12/12 eye pairs [detected-white-gutters]
+fred 2017: 12/12 eye pairs [detected-white-gutters]
+fred 2018: 12/12 eye pairs [detected-white-gutters]
+fred 2019: 12/12 eye pairs [detected-white-gutters]
+UNALIGNED fred 06/2020 (no-usable-eye-pair)
+fred 2020: 11/12 eye pairs [detected-white-gutters]
+fred 2021: 12/12 eye pairs [detected-white-gutters]
+fred 2022: 12/12 eye pairs [detected-white-gutters]
+fred 2023: 12/12 eye pairs [detected-white-gutters]
+----------------------------------------------------
+Grid images analysed: 64
+Grid images missing/unreadable: 0
+Portraits with usable eye pairs: 760/768
+Unaligned portraits: 8
+Written: /Users/jsndyks/Documents/Documents - Jason’s MacBook Air/repos/-/xmas/portrait-alignment.json
+Original JPEGs and Markdown files were not modified.
