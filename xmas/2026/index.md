@@ -22,6 +22,8 @@ This year's monthly photos finish on Alma and Nell's 14th birthday.<br/>
 
 Happy Birthday, 12th December 2026.
 
+Click for bigger versions, click those for animations.
+
 #### &raquo; ALMA
 
 <div class="imgLink">
