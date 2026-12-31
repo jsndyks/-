@@ -1,5 +1,5 @@
 <head><title> xmas 2014 </title>
-  <script src="https://jsndyks.github.io/web/js/lightbox.js?v=10" defer></script>
+  <script src="https://jsndyks.github.io/web/js/lightbox.js?v=11" defer></script>
   <link rel="stylesheet" href="https://jsndyks.github.io/web/css/lightbox.css">
   <link rel="stylesheet" type="text/css" href="https://jsndyks.github.io/web/css/pages.css"/>
   <link rel="stylesheet" type="text/css" href="https://jsndyks.github.io/web/css/xmas.css"/>
