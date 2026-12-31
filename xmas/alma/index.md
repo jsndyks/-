@@ -1,15 +1,9 @@
-<head><title> alma </title>/head>
-
-<link rel="stylesheet" type="text/css" href="https://jsndyks.github.io/web/css/pages.css"/>
-
-  <style>
-    ul {list-style-type: "» "; margin-left:-1em}
-    li {padding-top:0.25em;padding-bottom:0.25em;}
-    .crash {font-weight:bold; font-size:100%}
-    .crash .caps {font-weight:bold; font-size:90%; font-variant-caps: all-caps}
-    .indent {font-style:normal}
-    .navBar {float:right; padding-left:1em; text-align:right; markdown:1}
-  </style>
+<head><title> alma </title></title>
+  <script src="https://jsndyks.github.io/web/js/lightbox.js?v=11" defer></script>
+  <link rel="stylesheet" href="https://jsndyks.github.io/web/css/lightbox.css">
+  <link rel="stylesheet" type="text/css" href="https://jsndyks.github.io/web/css/pages.css"/>
+  <link rel="stylesheet" type="text/css" href="https://jsndyks.github.io/web/css/xmas.css"/>
+</head>
 
 <div class="oneCol" markdown="1">
   <div class='navBar' markdown="1">
