@@ -1,5 +1,5 @@
 <head><title> fred </title>
-  <script src="https://jsndyks.github.io/web/js/lightbox.js?v=7" defer></script>
+  <script src="https://jsndyks.github.io/web/js/lightbox.js?v=8" defer></script>
   <link rel="stylesheet" href="https://jsndyks.github.io/web/css/lightbox.css">
   <link rel="stylesheet" type="text/css" href="https://jsndyks.github.io/web/css/pages.css"/>
   <link rel="stylesheet" type="text/css" href="https://jsndyks.github.io/web/css/xmas.css"/>
